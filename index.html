@@ -42,7 +42,7 @@ const date = d => d ? new Date(d + 'T12:00:00').toLocaleDateString('en-US', {yea
 // Google search is more reliable than guessed deep links.
 const jw = f => `https://www.google.com/search?q=${encodeURIComponent(f.title + ' movie 2026 where to watch')}`;
 const link = (label, f) => `<a href="${jw(f)}" target="_blank" rel="noopener">${esc(label)}</a>`;
-const money = (o, f) => !o ? dash : link(`$${o.price.toFixed(2)}`, f) + (o.where ? ` · ${esc(o.where)}` : '');
+const money = (o, f) => !o ? dash : link(`$${o.price.toFixed(2)}`, f);
 const tags = f => (f.subscription||[]).map(s => `<span class="tag">${link(s, f)}</span>`).join('');
 const name = f => `<strong>${esc(f.title)}</strong>` +
   ((f.categories || []).length ? `<div class="cats">${f.categories.map(c => `<span class="cat">${esc(c)}</span>`).join('')}</div>` : '');
