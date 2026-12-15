@@ -15,6 +15,9 @@
   th { color:#aaa; font-weight:600 }
   .empty { color:#777; font-style:italic }
   .tag { display:inline-block; background:#2a2a2a; border-radius:4px; padding:0 .4rem; margin:0 .2rem .2rem 0 }
+  #tabs { display:flex; gap:.5rem; margin-top:1rem }
+  .tab { background:#222; color:#ccc; border:1px solid #444; border-radius:6px 6px 0 0; padding:.5rem 1rem; font-size:1rem; cursor:pointer }
+  .tab.active { background:#d4af37; color:#111; border-color:#d4af37; font-weight:600 }
   th.sortable { cursor:pointer; user-select:none }
   th.sortable:hover { color:#d4af37 }
   input[type=checkbox] { width:1.1rem; height:1.1rem; accent-color:#d4af37; cursor:pointer }
@@ -26,6 +29,7 @@
 <body>
 <h1>🏆 How to Watch the Oscar Shortlist</h1>
 <p class="note" id="meta"></p>
+<div id="tabs"></div>
 <div id="app"></div>
 <script src="data.js"></script>
 <script>
@@ -65,7 +69,10 @@ function table(id, cols, rows) {
     cols.map(c => `<td>${c[1](f)}</td>`).join('') + '</tr>').join('');
   return `<table><tr><th>Watched</th>${head}</tr>${body}</table>`;
 }
-const by = s => D.films.filter(f => f.status === s && !watched.has(f.title));
+const isShort = f => (f.categories || []).length > 0 && f.categories.every(c => /Short/.test(c));
+let tab = 'features';
+const inTab = f => (tab === 'shorts') === isShort(f);
+const by = s => D.films.filter(f => inTab(f) && f.status === s && !watched.has(f.title));
 const num = o => o ? o.price : null;
 const dt = d => d || null;
 
@@ -96,10 +103,19 @@ const watchedCols = [
   ['Subscription service', f => (f.subscription||[]).map(s => `<span class="tag">${esc(s)}</span>`).join('') || dash, f => (f.subscription||[]).length ? f.subscription[0] : null]
 ];
 function render() {
+  const count = t => D.films.filter(f => (t === 'shorts') === isShort(f)).length;
+  document.getElementById('tabs').innerHTML = [['features', 'Feature Films'], ['shorts', 'Short Films']]
+    .map(([id, label]) => `<button class="tab${tab === id ? ' active' : ''}" data-tab="${id}">${label} (${count(id)})</button>`).join('');
   document.getElementById('app').innerHTML = sections.map(([h, s, cols]) =>
     `<h2>${h}</h2>` + table(s, cols, by(s))).join('') +
-    `<h2>✅ Watched</h2>` + table('watched', watchedCols, D.films.filter(f => watched.has(f.title)));
+    `<h2>✅ Watched</h2>` + table('watched', watchedCols, D.films.filter(f => inTab(f) && watched.has(f.title)));
 }
+document.getElementById('tabs').addEventListener('click', e => {
+  const b = e.target.closest('button[data-tab]');
+  if (!b) return;
+  tab = b.dataset.tab;
+  render();
+});
 
 document.getElementById('meta').textContent =
   `${D.year} Oscar shortlisted films · USA availability · data as of ${D.asOf}`;
