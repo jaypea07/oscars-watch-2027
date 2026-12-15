@@ -28,8 +28,7 @@ window.OSCAR_DATA = {
     "Original Score",
     "Sound",
     "Visual Effects"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/project-hail-mary"
+   ]
   },
   {
    "title": "The Odyssey",
@@ -49,8 +48,7 @@ window.OSCAR_DATA = {
     "Original Song",
     "Sound",
     "Visual Effects"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/the-odyssey-2026"
+   ]
   },
   {
    "title": "Dune: Part Three",
@@ -65,8 +63,7 @@ window.OSCAR_DATA = {
     "Original Score",
     "Sound",
     "Visual Effects"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/dune-part-three"
+   ]
   },
   {
    "title": "Disclosure Day",
@@ -107,8 +104,7 @@ window.OSCAR_DATA = {
    "categories": [
     "Original Score",
     "Original Song"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/toy-story-5"
+   ]
   },
   {
    "title": "Wuthering Heights",
@@ -125,8 +121,7 @@ window.OSCAR_DATA = {
    "categories": [
     "Original Score",
     "Original Song"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/wuthering-heights-2026"
+   ]
   },
   {
    "title": "Michael",
@@ -146,8 +141,7 @@ window.OSCAR_DATA = {
    "categories": [
     "Makeup & Hairstyling",
     "Sound"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/michael-2025-0"
+   ]
   },
   {
    "title": "Spider-Man: Brand New Day",
@@ -165,8 +159,7 @@ window.OSCAR_DATA = {
    "categories": [
     "Sound",
     "Visual Effects"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/spider-man-brand-new-day"
+   ]
   },
   {
    "title": "Star Wars: The Mandalorian and Grogu",
@@ -185,8 +178,7 @@ window.OSCAR_DATA = {
    "wideRelease": "2026-05-22",
    "categories": [
     "Visual Effects"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/the-mandalorian-and-grogu"
+   ]
   },
   {
    "title": "The Devil Wears Prada 2",
@@ -206,8 +198,7 @@ window.OSCAR_DATA = {
    "wideRelease": "2026-05-01",
    "categories": [
     "Original Song"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/the-devil-wears-prada-2"
+   ]
   },
   {
    "title": "The Hunger Games: Sunrise on the Reaping",
@@ -218,8 +209,7 @@ window.OSCAR_DATA = {
    "wideRelease": "2026-11-20",
    "categories": [
     "Original Song"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/the-hunger-games-sunrise-on-the-reaping"
+   ]
   },
   {
    "title": "The Bride!",
@@ -239,8 +229,7 @@ window.OSCAR_DATA = {
    "categories": [
     "Cinematography",
     "Makeup & Hairstyling"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/the-bride-2025"
+   ]
   },
   {
    "title": "Coyote vs. Acme",
@@ -257,8 +246,7 @@ window.OSCAR_DATA = {
    "wideRelease": "2026-08-28",
    "categories": [
     "Original Score"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/coyote-vs-acme"
+   ]
   },
   {
    "title": "The Sheep Detectives",
@@ -275,8 +263,7 @@ window.OSCAR_DATA = {
    "wideRelease": "2026-05-08",
    "categories": [
     "Visual Effects"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/three-bags-full-a-sheep-detective-movie"
+   ]
   },
   {
    "title": "Godzilla Minus Zero",
@@ -288,8 +275,7 @@ window.OSCAR_DATA = {
    "wideRelease": "2026-11-06",
    "categories": [
     "Visual Effects"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/godzilla-minus-zero"
+   ]
   },
   {
    "title": "Digger",
@@ -307,8 +293,7 @@ window.OSCAR_DATA = {
     "Original Score",
     "Sound",
     "Visual Effects"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/digger-2026"
+   ]
   },
   {
    "title": "The Further Mis-Adventures of Cliff Booth",
@@ -325,8 +310,7 @@ window.OSCAR_DATA = {
     "Cinematography",
     "Makeup & Hairstyling",
     "Sound"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/the-adventures-of-cliff-booth"
+   ]
   },
   {
    "title": "Behemoth!",
@@ -338,8 +322,7 @@ window.OSCAR_DATA = {
    "categories": [
     "Original Song",
     "Sound"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/behemoth-1"
+   ]
   },
   {
    "title": "Ebenezer",
@@ -353,8 +336,7 @@ window.OSCAR_DATA = {
    },
    "categories": [
     "Makeup & Hairstyling"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/ebenezer-a-christmas-carol"
+   ]
   },
   {
    "title": "Obsession",
@@ -371,8 +353,7 @@ window.OSCAR_DATA = {
    "wideRelease": "2026-05-15",
    "categories": [
     "Original Score"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/obsession-2026"
+   ]
   },
   {
    "title": "Wildwood",
@@ -391,8 +372,7 @@ window.OSCAR_DATA = {
     "Original Score",
     "Original Song",
     "Visual Effects"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/wildwood"
+   ]
   },
   {
    "title": "Wicker",
@@ -409,8 +389,7 @@ window.OSCAR_DATA = {
    "categories": [
     "Makeup & Hairstyling",
     "Original Score"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/wicker"
+   ]
   },
   {
    "title": "Tenzing",
@@ -422,8 +401,7 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Original Score"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/tenzing"
+   ]
   },
   {
    "title": "You Can See Everything",
@@ -441,8 +419,7 @@ window.OSCAR_DATA = {
     "Cinematography",
     "Documentary Feature",
     "Original Score"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/you-can-see-everything"
+   ]
   },
   {
    "title": "Your Mother Your Mother Your Mother",
@@ -464,8 +441,7 @@ window.OSCAR_DATA = {
     "Cinematography",
     "Original Score",
     "Original Song"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/your-mother-your-mother-your-mother"
+   ]
   },
   {
    "title": "Werwulf",
@@ -477,8 +453,7 @@ window.OSCAR_DATA = {
     "Cinematography",
     "Makeup & Hairstyling"
    ],
-   "limitedRelease": "2026-12-25",
-   "justwatch": "https://www.justwatch.com/us/movie/werwulf"
+   "limitedRelease": "2026-12-25"
   },
   {
    "title": "Wild Horse Nine",
@@ -491,8 +466,7 @@ window.OSCAR_DATA = {
     "Cinematography",
     "Original Score"
    ],
-   "wideRelease": "2026-11-06",
-   "justwatch": "https://www.justwatch.com/us/movie/wild-horse-nine"
+   "wideRelease": "2026-11-06"
   },
   {
    "title": "Tuner",
@@ -510,8 +484,7 @@ window.OSCAR_DATA = {
    },
    "categories": [
     "Sound"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/tuner"
+   ]
   },
   {
    "title": "Queen at Sea",
@@ -527,8 +500,7 @@ window.OSCAR_DATA = {
    },
    "categories": [
     "Cinematography"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/queen-at-sea-2026"
+   ]
   },
   {
    "title": "Primetime",
@@ -545,8 +517,7 @@ window.OSCAR_DATA = {
    "categories": [
     "Cinematography"
    ],
-   "wideRelease": "2026-09-25",
-   "justwatch": "https://www.justwatch.com/us/movie/primetime"
+   "wideRelease": "2026-09-25"
   },
   {
    "title": "Paper Tiger",
@@ -564,8 +535,7 @@ window.OSCAR_DATA = {
     "Cinematography"
    ],
    "limitedRelease": "2026-11-13",
-   "wideRelease": "2026-11-20",
-   "justwatch": "https://www.justwatch.com/us/movie/paper-tiger-2026"
+   "wideRelease": "2026-11-20"
   },
   {
    "title": "Heart of the Beast",
@@ -580,8 +550,7 @@ window.OSCAR_DATA = {
    },
    "categories": [
     "Visual Effects"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/heart-of-the-beast"
+   ]
   },
   {
    "title": "The Invite",
@@ -593,8 +562,7 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Original Score"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/the-invite-2026"
+   ]
   },
   {
    "title": "The Eyes of Ghana",
@@ -606,8 +574,7 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Original Score"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/the-eyes-of-ghana"
+   ]
   },
   {
    "title": "The Debut",
@@ -621,8 +588,7 @@ window.OSCAR_DATA = {
     "Casting",
     "Original Score",
     "Original Song"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/the-debut-2026"
+   ]
   },
   {
    "title": "Artificial",
@@ -635,8 +601,7 @@ window.OSCAR_DATA = {
     "Original Song"
    ],
    "limitedRelease": "2026-12-25",
-   "wideRelease": "2027-01-08",
-   "justwatch": "https://www.justwatch.com/us/movie/artificial"
+   "wideRelease": "2027-01-08"
   },
   {
    "title": "By Any Means",
@@ -648,8 +613,7 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Original Song"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/by-any-means-2026"
+   ]
   },
   {
    "title": "Gregg Allman: The Music of My Soul",
@@ -663,8 +627,7 @@ window.OSCAR_DATA = {
    },
    "categories": [
     "Original Song"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/gregg-allman-the-music-of-my-soul"
+   ]
   },
   {
    "title": "Linda Perry: Let It Die Here",
@@ -676,8 +639,7 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Original Song"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/linda-perry-let-it-die-here"
+   ]
   },
   {
    "title": "Maserati: The Brothers",
@@ -688,8 +650,7 @@ window.OSCAR_DATA = {
    "limitedRelease": "2027-01-29",
    "categories": [
     "Original Song"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/maserati-the-brothers-2026"
+   ]
   },
   {
    "title": "Adult Supervision",
@@ -711,8 +672,7 @@ window.OSCAR_DATA = {
    "categories": [
     "Cinematography",
     "International Feature"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/all-of-a-sudden"
+   ]
   },
   {
    "title": "Ben'Imana",
@@ -722,8 +682,7 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "International Feature"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/benimana"
+   ]
   },
   {
    "title": "Coward",
@@ -734,8 +693,7 @@ window.OSCAR_DATA = {
    "categories": [
     "International Feature"
    ],
-   "limitedRelease": "2026-12-25",
-   "justwatch": "https://www.justwatch.com/us/movie/coward"
+   "limitedRelease": "2026-12-25"
   },
   {
    "title": "The Dreamed Adventure",
@@ -759,8 +717,7 @@ window.OSCAR_DATA = {
     "Cinematography",
     "International Feature",
     "Makeup & Hairstyling"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/fatherland-2026-1"
+   ]
   },
   {
    "title": "Filipiñana",
@@ -778,8 +735,7 @@ window.OSCAR_DATA = {
    },
    "categories": [
     "International Feature"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/filipinana"
+   ]
   },
   {
    "title": "Fjord",
@@ -798,8 +754,7 @@ window.OSCAR_DATA = {
     "Casting",
     "Cinematography",
     "International Feature"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/fjord"
+   ]
   },
   {
    "title": "La Bola Negra",
@@ -815,8 +770,7 @@ window.OSCAR_DATA = {
     "International Feature",
     "Original Score",
     "Original Song"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/la-bola-negra"
+   ]
   },
   {
    "title": "Minotaur",
@@ -827,8 +781,7 @@ window.OSCAR_DATA = {
    "limitedRelease": "2026-11-20",
    "categories": [
     "International Feature"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/minotaur-2026"
+   ]
   },
   {
    "title": "Once upon a Time in the Middle East",
@@ -839,8 +792,7 @@ window.OSCAR_DATA = {
    "categories": [
     "International Feature"
    ],
-   "limitedRelease": "2026-10-09",
-   "justwatch": "https://www.justwatch.com/us/movie/once-upon-a-time-in-the-middle-east"
+   "limitedRelease": "2026-10-09"
   },
   {
    "title": "Possible Love",
@@ -853,8 +805,7 @@ window.OSCAR_DATA = {
    "limitedRelease": "2026-10-23",
    "categories": [
     "International Feature"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/possible-love"
+   ]
   },
   {
    "title": "Rehearsals for a Revolution",
@@ -866,8 +817,7 @@ window.OSCAR_DATA = {
    "categories": [
     "Documentary Feature",
     "International Feature"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/rehearsals-for-a-revolution"
+   ]
   },
   {
    "title": "Rose",
@@ -878,8 +828,7 @@ window.OSCAR_DATA = {
    "categories": [
     "Cinematography",
     "International Feature"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/rose-2026"
+   ]
   },
   {
    "title": "Woman Unknown",
@@ -889,8 +838,7 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "International Feature"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/woman-unknown"
+   ]
   },
   {
    "title": "American Doctor",
@@ -905,8 +853,7 @@ window.OSCAR_DATA = {
    },
    "categories": [
     "Documentary Feature"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/american-doctor"
+   ]
   },
   {
    "title": "Ask E. Jean",
@@ -921,8 +868,7 @@ window.OSCAR_DATA = {
    },
    "categories": [
     "Documentary Feature"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/ask-e-jean"
+   ]
   },
   {
    "title": "The Bend in the River",
@@ -934,8 +880,7 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Documentary Feature"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/the-bend-in-the-river"
+   ]
   },
   {
    "title": "Birds of War",
@@ -959,8 +904,7 @@ window.OSCAR_DATA = {
    "limitedRelease": "2026-11-27",
    "categories": [
     "Documentary Feature"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/14th"
+   ]
   },
   {
    "title": "A Fox under a Pink Moon",
@@ -971,8 +915,7 @@ window.OSCAR_DATA = {
    "categories": [
     "Documentary Feature"
    ],
-   "limitedRelease": "2026-12-02",
-   "justwatch": "https://www.justwatch.com/us/movie/a-fox-under-a-pink-moon"
+   "limitedRelease": "2026-12-02"
   },
   {
    "title": "Musk",
@@ -988,8 +931,7 @@ window.OSCAR_DATA = {
    },
    "categories": [
     "Documentary Feature"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/musk-2026"
+   ]
   },
   {
    "title": "NAZA",
@@ -1002,8 +944,7 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Documentary Feature"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/naza"
+   ]
   },
   {
    "title": "Once upon a Time in Harlem",
@@ -1014,8 +955,7 @@ window.OSCAR_DATA = {
    "limitedRelease": "2026-10-16",
    "categories": [
     "Documentary Feature"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/once-upon-a-time-in-harlem"
+   ]
   },
   {
    "title": "One in a Million",
@@ -1028,8 +968,7 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Documentary Feature"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/one-in-a-million-2026"
+   ]
   },
   {
    "title": "Remake",
@@ -1046,8 +985,7 @@ window.OSCAR_DATA = {
    },
    "categories": [
     "Documentary Feature"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/remake-2025"
+   ]
   },
   {
    "title": "Steal This Story, Please!",
@@ -1064,8 +1002,7 @@ window.OSCAR_DATA = {
    "limitedRelease": "2026-04-10",
    "categories": [
     "Documentary Feature"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/steal-this-story-please"
+   ]
   },
   {
    "title": "To Hold a Mountain",
@@ -1093,8 +1030,7 @@ window.OSCAR_DATA = {
    "limitedRelease": "2026-11-06",
    "categories": [
     "Casting"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/being-heumann"
+   ]
   },
   {
    "title": "Clarissa",
@@ -1106,8 +1042,7 @@ window.OSCAR_DATA = {
    "wideRelease": "2027-01-22",
    "categories": [
     "Casting"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/clarissa-2026"
+   ]
   },
   {
    "title": "Club Kid",
@@ -1121,8 +1056,7 @@ window.OSCAR_DATA = {
    },
    "categories": [
     "Casting"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/club-kid"
+   ]
   },
   {
    "title": "Elsinore",
@@ -1134,8 +1068,7 @@ window.OSCAR_DATA = {
    "wideRelease": "2026-12-11",
    "categories": [
     "Casting"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/elsinore"
+   ]
   },
   {
    "title": "I Play Rocky",
@@ -1153,8 +1086,7 @@ window.OSCAR_DATA = {
    "wideRelease": "2026-11-20",
    "categories": [
     "Casting"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/i-play-rocky"
+   ]
   },
   {
    "title": "Apart",
@@ -1258,8 +1190,7 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Animated Short Film"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/daughters-of-the-late-colonel"
+   ]
   },
   {
    "title": "18 Months",
@@ -1283,8 +1214,7 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Animated Short Film"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/god-is-shy"
+   ]
   },
   {
    "title": "Living with a Visionary",
@@ -1298,8 +1228,7 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Animated Short Film"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/living-with-a-visionary"
+   ]
   },
   {
    "title": "Paper Trail",
@@ -1311,8 +1240,7 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Animated Short Film"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/paper-trail-2026"
+   ]
   },
   {
    "title": "The Undying Pain of Existence",
@@ -1410,8 +1338,7 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Live Action Short"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/flesh-impact"
+   ]
   },
   {
    "title": "For the Opponents",
@@ -1476,8 +1403,7 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Live Action Short"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/jazz-infernal"
+   ]
   },
   {
    "title": "Kiloran Bay",
@@ -1515,8 +1441,7 @@ window.OSCAR_DATA = {
    "wideRelease": "2026-12-08",
    "categories": [
     "Documentary Short"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/the-baddest-speechwriter-of-all"
+   ]
   },
   {
    "title": "The Boys and the Bees",
@@ -1528,8 +1453,7 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Documentary Short"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/the-boys-and-the-bees"
+   ]
   },
   {
    "title": "A Derailment",
@@ -1564,8 +1488,7 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Documentary Short"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/the-hotline"
+   ]
   },
   {
    "title": "Listen",
@@ -1602,8 +1525,7 @@ window.OSCAR_DATA = {
    "wideRelease": "2026-11-24",
    "categories": [
     "Documentary Short"
-   ],
-   "justwatch": "https://www.justwatch.com/us/movie/one-last-order"
+   ]
   },
   {
    "title": "An Open Field",
@@ -1616,8 +1538,7 @@ window.OSCAR_DATA = {
    "categories": [
     "Documentary Short"
    ],
-   "wideRelease": "2026-12-01",
-   "justwatch": "https://www.justwatch.com/us/movie/an-open-field"
+   "wideRelease": "2026-12-01"
   },
   {
    "title": "Outposts: Nothing Here Is Yours",
@@ -1651,8 +1572,7 @@ window.OSCAR_DATA = {
    "futureStreaming": {
     "service": "HBO Max",
     "date": "2026-12-29"
-   },
-   "justwatch": "https://www.justwatch.com/us/movie/theyre-here"
+   }
   },
   {
    "title": "The Tuners",
