@@ -16,6 +16,9 @@
   .cat { color:#999; font-size:.8rem }
   .empty { color:#777; font-style:italic }
   .tag { display:inline-block; background:#2a2a2a; border-radius:4px; padding:0 .4rem; margin:0 .2rem .2rem 0 }
+  th.sortable { cursor:pointer; user-select:none }
+  th.sortable:hover { color:#d4af37 }
+  input[type=checkbox] { width:1.1rem; height:1.1rem; accent-color:#d4af37; cursor:pointer }
   .future { color:#8ac; font-size:.85rem }
 </style>
 </head>
@@ -32,40 +35,87 @@ const date = d => d ? new Date(d + 'T12:00:00').toLocaleDateString('en-US', {yea
 const money = o => !o ? dash : `$${o.price.toFixed(2)}` + (o.where ? ` · ${esc(o.where)}` : '');
 const name = f => `<strong>${esc(f.title)}</strong><br><span class="cat">${esc(f.category)}</span>`;
 
-function table(cols, rows) {
+const KEY = 'oscars-watched-' + D.year;
+let watched = new Set();
+try { watched = new Set(JSON.parse(localStorage.getItem(KEY) || '[]')); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify([...watched])); } catch (e) {} };
+const sorts = {}; // section id -> { col, dir }
+
+// Each column: [label, render, sortValue]; the checkbox column is added by table().
+function table(id, cols, rows) {
   if (!rows.length) return '<p class="empty">None.</p>';
-  return `<table><tr>${cols.map(c => `<th>${c[0]}</th>`).join('')}</tr>` +
-    rows.map(f => `<tr>${cols.map(c => `<td>${c[1](f)}</td>`).join('')}</tr>`).join('') + '</table>';
+  const s = sorts[id];
+  if (s) {
+    const key = cols[s.col][2];
+    rows = [...rows].sort((a, b) => {
+      const x = key(a), y = key(b);
+      if (x == null && y == null) return 0;
+      if (x == null) return 1; // blanks always last
+      if (y == null) return -1;
+      return (x < y ? -1 : x > y ? 1 : 0) * s.dir;
+    });
+  }
+  const head = cols.map((c, i) => {
+    const arrow = s && s.col === i ? (s.dir > 0 ? ' ▲' : ' ▼') : '';
+    return `<th class="sortable" data-sec="${id}" data-col="${i}">${c[0]}${arrow}</th>`;
+  }).join('');
+  const body = rows.map(f => `<tr><td><input type="checkbox" data-title="${esc(f.title)}" ${watched.has(f.title) ? 'checked' : ''} aria-label="Watched ${esc(f.title)}"></td>` +
+    cols.map(c => `<td>${c[1](f)}</td>`).join('') + '</tr>').join('');
+  return `<table><tr><th>Watched</th>${head}</tr>${body}</table>`;
 }
-const by = s => D.films.filter(f => f.status === s);
+const by = s => D.films.filter(f => f.status === s && !watched.has(f.title));
+const num = o => o ? o.price : null;
+const dt = d => d || null;
 
 const future = f => [
   f.futureStreaming && `Coming to ${esc(f.futureStreaming.service)} ${date(f.futureStreaming.date)}`,
   f.futureRentBuy && `Rent/buy ${date(f.futureRentBuy.date)}`
 ].filter(Boolean).map(t => `<div class="future">${t}</div>`).join('');
 
+const filmCol = ['Film', name, f => f.title];
+const releaseCols = [filmCol, ['Limited release', f => date(f.limitedRelease), f => dt(f.limitedRelease)], ['Wide release', f => date(f.wideRelease), f => dt(f.wideRelease)]];
 const sections = [
   ['Streaming', 'streaming', [
-    ['Film', name],
-    ['Subscription service <small>(optional)</small>', f => (f.subscription||[]).map(s => `<span class="tag">${esc(s)}</span>`).join('') || dash],
-    ['Lowest rental', f => money(f.lowestRent)],
-    ['Lowest purchase', f => money(f.lowestBuy)],
-    ['Coming soon', f => future(f) || dash]
+    filmCol,
+    ['Subscription service <small>(optional)</small>', f => (f.subscription||[]).map(s => `<span class="tag">${esc(s)}</span>`).join('') || dash, f => (f.subscription||[]).length ? f.subscription[0] : null],
+    ['Lowest rental', f => money(f.lowestRent), f => num(f.lowestRent)],
+    ['Lowest purchase', f => money(f.lowestBuy), f => num(f.lowestBuy)],
+    ['Coming soon', f => future(f) || dash, f => (f.futureStreaming && f.futureStreaming.date) || (f.futureRentBuy && f.futureRentBuy.date) || null]
   ]],
-  ['In Theaters', 'theaters', [
-    ['Film', name], ['Limited release', f => date(f.limitedRelease)], ['Wide release', f => date(f.wideRelease)]
-  ]],
-  ['Upcoming Releases', 'upcoming', [
-    ['Film', name], ['Limited release', f => date(f.limitedRelease)], ['Wide release', f => date(f.wideRelease)]
-  ]],
-  ['Unavailable', 'unavailable', [['Film', name]]],
-  ['Availability not yet verified', 'unverified', [['Film', name]]]
+  ['In Theaters', 'theaters', releaseCols],
+  ['Upcoming Releases', 'upcoming', releaseCols],
+  ['Unavailable', 'unavailable', [filmCol]],
+  ['Availability not yet verified', 'unverified', [filmCol]]
 ];
+const statusLabel = { streaming: 'Streaming', theaters: 'In Theaters', upcoming: 'Upcoming', unavailable: 'Unavailable', unverified: 'Not yet verified' };
+const watchedCols = [
+  filmCol,
+  ['Status', f => statusLabel[f.status] || esc(f.status), f => f.status],
+  ['Subscription service', f => (f.subscription||[]).map(s => `<span class="tag">${esc(s)}</span>`).join('') || dash, f => (f.subscription||[]).length ? f.subscription[0] : null]
+];
+function render() {
+  document.getElementById('app').innerHTML = sections.map(([h, s, cols]) =>
+    `<h2>${h}</h2>` + table(s, cols, by(s))).join('') +
+    `<h2>✅ Watched</h2>` + table('watched', watchedCols, D.films.filter(f => watched.has(f.title)));
+}
 
 document.getElementById('meta').textContent =
   `${D.year} nominees · USA availability · data as of ${D.asOf}`;
-document.getElementById('app').innerHTML = sections.map(([h, s, cols]) =>
-  `<h2>${h}</h2>` + table(cols, by(s))).join('');
+document.getElementById('app').addEventListener('change', e => {
+  if (e.target.type !== 'checkbox') return;
+  const t = e.target.dataset.title;
+  e.target.checked ? watched.add(t) : watched.delete(t);
+  save();
+  render();
+});
+document.getElementById('app').addEventListener('click', e => {
+  const th = e.target.closest('th.sortable');
+  if (!th) return;
+  const id = th.dataset.sec, col = +th.dataset.col, s = sorts[id];
+  sorts[id] = s && s.col === col ? { col, dir: -s.dir } : { col, dir: 1 };
+  render();
+});
+render();
 </script>
 </body>
 </html>
