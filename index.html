@@ -78,7 +78,7 @@ function table(id, cols, rows) {
   }).join('');
   const body = rows.map(f => `<tr><td><input type="checkbox" data-title="${esc(f.title)}" ${watched.has(f.title) ? 'checked' : ''} aria-label="Watched ${esc(f.title)}"></td>` +
     cols.map(c => `<td>${c[1](f)}</td>`).join('') + '</tr>').join('');
-  return `<table><tr><th>Watched</th>${head}</tr>${body}</table>`;
+  return `<table><tr><th title="Watched" aria-label="Watched">✓</th>${head}</tr>${body}</table>`;
 }
 const isShort = f => (f.categories || []).length > 0 && f.categories.every(c => /Short/.test(c));
 let tab = 'features';
