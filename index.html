@@ -91,7 +91,7 @@ const releaseCols = [filmCol, ['Limited release', f => date(f.limitedRelease), f
 const sections = [
   ['Streaming', 'streaming', [
     filmCol,
-    ['Subscription service <small>(optional)</small>', f => (f.subscription||[]).map(s => `<span class="tag">${esc(s)}</span>`).join('') || dash, f => (f.subscription||[]).length ? f.subscription[0] : null],
+    ['Subscription service', f => (f.subscription||[]).map(s => `<span class="tag">${esc(s)}</span>`).join('') || dash, f => (f.subscription||[]).length ? f.subscription[0] : null],
     ['Lowest rental', f => money(f.lowestRent), f => num(f.lowestRent)],
     ['Lowest purchase', f => money(f.lowestBuy), f => num(f.lowestBuy)],
     ['Coming soon', f => future(f) || dash, f => (f.futureStreaming && f.futureStreaming.date) || (f.futureRentBuy && f.futureRentBuy.date) || null]
