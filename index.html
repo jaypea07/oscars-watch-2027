@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Watch the Oscar Nominees (USA)</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 960px; margin: 2rem auto; padding: 0 1rem; background:#111; color:#eee; }
+  h1 { color:#d4af37; margin-bottom:.2rem }
+  h2 { border-bottom:2px solid #d4af37; padding-bottom:.3rem; margin-top:2.5rem }
+  h3 { color:#d4af37; font-size:1rem; margin:1.2rem 0 .4rem }
+  .note { color:#aaa; font-size:.9rem }
+  table { width:100%; border-collapse:collapse; font-size:.92rem }
+  th, td { text-align:left; padding:.45rem .5rem; border-bottom:1px solid #333; vertical-align:top }
+  th { color:#aaa; font-weight:600 }
+  .cat { color:#999; font-size:.8rem }
+  .empty { color:#777; font-style:italic }
+  .tag { display:inline-block; background:#2a2a2a; border-radius:4px; padding:0 .4rem; margin:0 .2rem .2rem 0 }
+  .future { color:#8ac; font-size:.85rem }
+</style>
+</head>
+<body>
+<h1>🏆 How to Watch the Oscar Nominees</h1>
+<p class="note" id="meta"></p>
+<div id="app"></div>
+<script src="data.js"></script>
+<script>
+const D = window.OSCAR_DATA;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const dash = '<span class="empty">—</span>';
+const date = d => d ? new Date(d + 'T12:00:00').toLocaleDateString('en-US', {year:'numeric', month:'short', day:'numeric'}) : dash;
+const money = o => !o ? dash : `$${o.price.toFixed(2)}` + (o.where ? ` · ${esc(o.where)}` : '');
+const name = f => `<strong>${esc(f.title)}</strong><br><span class="cat">${esc(f.category)}</span>`;
+
+function table(cols, rows) {
+  if (!rows.length) return '<p class="empty">None.</p>';
+  return `<table><tr>${cols.map(c => `<th>${c[0]}</th>`).join('')}</tr>` +
+    rows.map(f => `<tr>${cols.map(c => `<td>${c[1](f)}</td>`).join('')}</tr>`).join('') + '</table>';
+}
+const by = s => D.films.filter(f => f.status === s);
+
+const future = f => [
+  f.futureStreaming && `Coming to ${esc(f.futureStreaming.service)} ${date(f.futureStreaming.date)}`,
+  f.futureRentBuy && `Rent/buy ${date(f.futureRentBuy.date)}`
+].filter(Boolean).map(t => `<div class="future">${t}</div>`).join('');
+
+const sections = [
+  ['Streaming', 'streaming', [
+    ['Film', name],
+    ['Subscription service <small>(optional)</small>', f => (f.subscription||[]).map(s => `<span class="tag">${esc(s)}</span>`).join('') || dash],
+    ['Lowest rental', f => money(f.lowestRent)],
+    ['Lowest purchase', f => money(f.lowestBuy)],
+    ['Coming soon', f => future(f) || dash]
+  ]],
+  ['In Theaters', 'theaters', [
+    ['Film', name], ['Limited release', f => date(f.limitedRelease)], ['Wide release', f => date(f.wideRelease)]
+  ]],
+  ['Upcoming Releases', 'upcoming', [
+    ['Film', name], ['Limited release', f => date(f.limitedRelease)], ['Wide release', f => date(f.wideRelease)]
+  ]],
+  ['Unavailable', 'unavailable', [['Film', name]]],
+  ['Availability not yet verified', 'unverified', [['Film', name]]]
+];
+
+document.getElementById('meta').textContent =
+  `${D.year} nominees · USA availability · data as of ${D.asOf}`;
+document.getElementById('app').innerHTML = sections.map(([h, s, cols]) =>
+  `<h2>${h}</h2>` + table(cols, by(s))).join('');
+</script>
+</body>
+</html>
