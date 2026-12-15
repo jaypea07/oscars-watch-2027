@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How to Watch the Oscar Nominees (USA)</title>
+<title>How to Watch the Oscar Shortlist (USA)</title>
 <style>
   body { font-family: system-ui, sans-serif; max-width: 960px; margin: 2rem auto; padding: 0 1rem; background:#111; color:#eee; }
   h1 { color:#d4af37; margin-bottom:.2rem }
@@ -18,11 +18,13 @@
   th.sortable { cursor:pointer; user-select:none }
   th.sortable:hover { color:#d4af37 }
   input[type=checkbox] { width:1.1rem; height:1.1rem; accent-color:#d4af37; cursor:pointer }
+  .cats { margin-top:.2rem }
+  .cat { display:inline-block; color:#c9b458; border:1px solid #4a4220; border-radius:10px; font-size:.7rem; padding:0 .45rem; margin:0 .25rem .2rem 0 }
   .future { color:#8ac; font-size:.85rem }
 </style>
 </head>
 <body>
-<h1>🏆 How to Watch the Oscar Nominees</h1>
+<h1>🏆 How to Watch the Oscar Shortlist</h1>
 <p class="note" id="meta"></p>
 <div id="app"></div>
 <script src="data.js"></script>
@@ -32,7 +34,8 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':
 const dash = '<span class="empty">—</span>';
 const date = d => d ? new Date(d + 'T12:00:00').toLocaleDateString('en-US', {year:'numeric', month:'short', day:'numeric'}) : dash;
 const money = o => !o ? dash : `$${o.price.toFixed(2)}` + (o.where ? ` · ${esc(o.where)}` : '');
-const name = f => `<strong>${esc(f.title)}</strong>`;
+const name = f => `<strong>${esc(f.title)}</strong>` +
+  ((f.categories || []).length ? `<div class="cats">${f.categories.map(c => `<span class="cat">${esc(c)}</span>`).join('')}</div>` : '');
 
 const KEY = 'oscars-watched-' + D.year;
 let watched = new Set();
@@ -99,7 +102,7 @@ function render() {
 }
 
 document.getElementById('meta').textContent =
-  `${D.year} nominees · USA availability · data as of ${D.asOf}`;
+  `${D.year} Oscar shortlisted films · USA availability · data as of ${D.asOf}`;
 document.getElementById('app').addEventListener('change', e => {
   if (e.target.type !== 'checkbox') return;
   const t = e.target.dataset.title;

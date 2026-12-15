@@ -1,276 +1,18 @@
-// USA availability for the 98th Academy Awards (2026) nominated feature films.
+// USA availability for the 99th Academy Awards (2027) shortlisted films, all 12 shortlist categories.
 // status: "streaming" | "theaters" | "upcoming" | "unavailable" | "unverified"
-// Prices are USD (lowest listed on JustWatch US search snippets, 2026-12-15); where = provider if known.
-// null means no rent/buy option found. Re-verify on justwatch.com/us before publishing.
-// Theaters/upcoming shape: { title, category, status: "theaters", limitedRelease: "YYYY-MM-DD", wideRelease: "YYYY-MM-DD" }
-// Streaming extras: futureStreaming: { service, date }, futureRentBuy: { date }
+// Prices are USD, lowest found (JustWatch US snippets and retailer pages); null = no rent/buy option found.
+// "unavailable" for shorts means no public US access was found (often festival-only).
+// Research cutoff: 2026-12-15. Re-verify on justwatch.com/us before publishing.
 window.OSCAR_DATA = {
- "year": 2026,
+ "year": 2027,
  "asOf": "2026-12-15",
  "films": [
   {
-   "title": "Sinners",
-   "category": "Best Picture",
-   "status": "streaming",
-   "subscription": [
-    "HBO Max"
-   ],
-   "lowestRent": {
-    "price": 5.99
-   },
-   "lowestBuy": {
-    "price": 14.99
-   }
-  },
-  {
-   "title": "One Battle After Another",
-   "category": "Best Picture",
+   "title": "Project Hail Mary",
    "status": "streaming",
    "subscription": [
     "Prime Video",
-    "HBO Max"
-   ],
-   "lowestRent": {
-    "price": 3.99
-   },
-   "lowestBuy": {
-    "price": 14.99
-   }
-  },
-  {
-   "title": "Bugonia",
-   "category": "Best Picture",
-   "status": "streaming",
-   "subscription": [
-    "Netflix"
-   ],
-   "lowestRent": {
-    "price": 3.99
-   },
-   "lowestBuy": {
-    "price": 14.99
-   }
-  },
-  {
-   "title": "F1",
-   "category": "Best Picture",
-   "status": "streaming",
-   "subscription": [
-    "Apple TV"
-   ],
-   "lowestRent": null,
-   "lowestBuy": {
-    "price": 7.99
-   }
-  },
-  {
-   "title": "Frankenstein",
-   "category": "Best Picture",
-   "status": "streaming",
-   "subscription": [
-    "Netflix"
-   ],
-   "lowestRent": null,
-   "lowestBuy": null
-  },
-  {
-   "title": "Train Dreams",
-   "category": "Best Picture",
-   "status": "streaming",
-   "subscription": [
-    "Netflix"
-   ],
-   "lowestRent": null,
-   "lowestBuy": null
-  },
-  {
-   "title": "Sentimental Value",
-   "category": "Best Picture",
-   "status": "streaming",
-   "subscription": [
-    "Hulu",
-    "Kanopy (free, library card)"
-   ],
-   "lowestRent": {
-    "price": 5.99
-   },
-   "lowestBuy": {
-    "price": 7.99,
-    "where": "Prime Video"
-   }
-  },
-  {
-   "title": "The Secret Agent",
-   "category": "Best Picture",
-   "status": "streaming",
-   "subscription": [
-    "Hulu"
-   ],
-   "lowestRent": {
-    "price": 5.99
-   },
-   "lowestBuy": {
-    "price": 7.99,
-    "where": "Prime Video"
-   }
-  },
-  {
-   "title": "Hamnet",
-   "category": "Best Picture",
-   "status": "streaming",
-   "subscription": [
-    "Netflix"
-   ],
-   "lowestRent": {
-    "price": 3.99
-   },
-   "lowestBuy": {
-    "price": 7.99
-   }
-  },
-  {
-   "title": "Marty Supreme",
-   "category": "Best Picture",
-   "status": "streaming",
-   "subscription": [
-    "HBO Max"
-   ],
-   "lowestRent": {
-    "price": 7.99,
-    "where": "Apple TV"
-   },
-   "lowestBuy": {
-    "price": 19.99
-   }
-  },
-  {
-   "title": "Blue Moon",
-   "category": "Best Actor",
-   "status": "streaming",
-   "subscription": [
-    "Netflix"
-   ],
-   "lowestRent": {
-    "price": 5.99
-   },
-   "lowestBuy": null
-  },
-  {
-   "title": "It Was Just an Accident",
-   "category": "International Feature",
-   "status": "streaming",
-   "subscription": [
-    "Hulu",
-    "Kanopy (free, library card)"
-   ],
-   "lowestRent": {
-    "price": 5.99
-   },
-   "lowestBuy": {
-    "price": 14.99
-   }
-  },
-  {
-   "title": "Sirât",
-   "category": "International Feature",
-   "status": "streaming",
-   "subscription": [
-    "Hulu",
-    "Kanopy (free, library card)"
-   ],
-   "lowestRent": {
-    "price": 5.99
-   },
-   "lowestBuy": {
-    "price": 7.99
-   }
-  },
-  {
-   "title": "The Voice of Hind Rajab",
-   "category": "International Feature",
-   "status": "streaming",
-   "subscription": [
-    "Hulu",
-    "Roku Channel (free, ads)",
-    "Tubi (free, ads)"
-   ],
-   "lowestRent": {
-    "price": 3.99
-   },
-   "lowestBuy": {
-    "price": 12.99
-   }
-  },
-  {
-   "title": "Arco",
-   "category": "Animated Feature",
-   "status": "streaming",
-   "subscription": [
-    "Hulu"
-   ],
-   "lowestRent": {
-    "price": 5.99
-   },
-   "lowestBuy": {
-    "price": 19.99
-   }
-  },
-  {
-   "title": "Little Amélie or the Character of Rain",
-   "category": "Animated Feature",
-   "status": "streaming",
-   "subscription": [],
-   "lowestRent": {
-    "price": 5.99
-   },
-   "lowestBuy": {
-    "price": 14.99
-   }
-  },
-  {
-   "title": "Zootopia 2",
-   "category": "Animated Feature",
-   "status": "streaming",
-   "subscription": [
-    "Disney+"
-   ],
-   "lowestRent": {
-    "price": 3.99
-   },
-   "lowestBuy": {
-    "price": 9.99
-   }
-  },
-  {
-   "title": "KPop Demon Hunters",
-   "category": "Animated Feature",
-   "status": "streaming",
-   "subscription": [
-    "Netflix"
-   ],
-   "lowestRent": null,
-   "lowestBuy": null
-  },
-  {
-   "title": "Elio",
-   "category": "Animated Feature",
-   "status": "streaming",
-   "subscription": [
-    "Disney+"
-   ],
-   "lowestRent": {
-    "price": 3.99
-   },
-   "lowestBuy": {
-    "price": 9.99
-   }
-  },
-  {
-   "title": "Avatar: Fire and Ash",
-   "category": "Visual Effects",
-   "status": "streaming",
-   "subscription": [
-    "Disney+"
+    "MGM+"
    ],
    "lowestRent": {
     "price": 3.99,
@@ -278,32 +20,1529 @@ window.OSCAR_DATA = {
    },
    "lowestBuy": {
     "price": 19.99,
-    "where": "Apple TV"
-   }
+    "where": "Prime Video"
+   },
+   "wideRelease": "2026-03-20",
+   "categories": [
+    "Cinematography",
+    "Original Score",
+    "Sound",
+    "Visual Effects"
+   ]
   },
   {
-   "title": "Jurassic World Rebirth",
-   "category": "Visual Effects",
+   "title": "The Odyssey",
+   "status": "streaming",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": {
+    "price": 19.99,
+    "where": "Prime Video"
+   },
+   "wideRelease": "2026-07-17",
+   "categories": [
+    "Casting",
+    "Cinematography",
+    "Makeup & Hairstyling",
+    "Original Score",
+    "Original Song",
+    "Sound",
+    "Visual Effects"
+   ]
+  },
+  {
+   "title": "Dune: Part Three",
+   "status": "upcoming",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "wideRelease": "2026-12-18",
+   "categories": [
+    "Cinematography",
+    "Makeup & Hairstyling",
+    "Original Score",
+    "Sound",
+    "Visual Effects"
+   ]
+  },
+  {
+   "title": "Disclosure Day",
    "status": "streaming",
    "subscription": [
-    "Netflix"
+    "Peacock"
+   ],
+   "lowestRent": {
+    "price": 5.99,
+    "where": "Prime Video"
+   },
+   "lowestBuy": {
+    "price": 9.99,
+    "where": "Prime Video"
+   },
+   "wideRelease": "2026-06-12",
+   "categories": [
+    "Cinematography",
+    "Original Score",
+    "Sound"
+   ]
+  },
+  {
+   "title": "Toy Story 5",
+   "status": "streaming",
+   "subscription": [
+    "Disney+"
+   ],
+   "lowestRent": {
+    "price": 5.99,
+    "where": "Amazon/Apple TV"
+   },
+   "lowestBuy": null,
+   "wideRelease": "2026-06-19",
+   "categories": [
+    "Original Score",
+    "Original Song"
+   ]
+  },
+  {
+   "title": "Wuthering Heights",
+   "status": "streaming",
+   "subscription": [
+    "Prime Video",
+    "HBO Max"
+   ],
+   "lowestRent": {
+    "price": 4.99
+   },
+   "lowestBuy": null,
+   "wideRelease": "2026-02-13",
+   "categories": [
+    "Original Score",
+    "Original Song"
+   ]
+  },
+  {
+   "title": "Michael",
+   "status": "streaming",
+   "subscription": [
+    "Starz"
+   ],
+   "lowestRent": {
+    "price": 5.99
+   },
+   "lowestBuy": {
+    "price": 19.99,
+    "where": "Prime Video"
+   },
+   "wideRelease": "2026-04-24",
+   "categories": [
+    "Makeup & Hairstyling",
+    "Sound"
+   ]
+  },
+  {
+   "title": "Spider-Man: Brand New Day",
+   "status": "streaming",
+   "subscription": [],
+   "lowestRent": {
+    "price": 5.99,
+    "where": "Prime Video"
+   },
+   "lowestBuy": {
+    "price": 19.99,
+    "where": "Prime Video"
+   },
+   "wideRelease": "2026-07-31",
+   "categories": [
+    "Sound",
+    "Visual Effects"
+   ]
+  },
+  {
+   "title": "Star Wars: The Mandalorian and Grogu",
+   "status": "streaming",
+   "subscription": [
+    "Disney+"
+   ],
+   "lowestRent": {
+    "price": 5.99,
+    "where": "Prime Video"
+   },
+   "lowestBuy": {
+    "price": 19.99,
+    "where": "Prime Video"
+   },
+   "wideRelease": "2026-05-22",
+   "categories": [
+    "Visual Effects"
+   ]
+  },
+  {
+   "title": "The Devil Wears Prada 2",
+   "status": "streaming",
+   "subscription": [
+    "Hulu",
+    "Disney+"
+   ],
+   "lowestRent": {
+    "price": 3.99,
+    "where": "Prime Video"
+   },
+   "lowestBuy": {
+    "price": 9.99,
+    "where": "Prime Video"
+   },
+   "wideRelease": "2026-05-01",
+   "categories": [
+    "Original Song"
+   ]
+  },
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "status": "theaters",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "wideRelease": "2026-11-20",
+   "categories": [
+    "Original Song"
+   ]
+  },
+  {
+   "title": "The Bride!",
+   "status": "streaming",
+   "subscription": [
+    "Prime Video",
+    "HBO Max"
+   ],
+   "lowestRent": {
+    "price": 4.99
+   },
+   "lowestBuy": null,
+   "wideRelease": "2026-03-06",
+   "categories": [
+    "Cinematography",
+    "Makeup & Hairstyling"
+   ]
+  },
+  {
+   "title": "Coyote vs. Acme",
+   "status": "streaming",
+   "subscription": [],
+   "lowestRent": {
+    "price": 5.99,
+    "where": "Apple TV/Prime Video"
+   },
+   "lowestBuy": {
+    "price": 8.99,
+    "where": "Prime Video"
+   },
+   "wideRelease": "2026-08-28",
+   "categories": [
+    "Original Score"
+   ]
+  },
+  {
+   "title": "The Sheep Detectives",
+   "status": "streaming",
+   "subscription": [
+    "Prime Video"
    ],
    "lowestRent": {
     "price": 3.99
    },
    "lowestBuy": {
-    "price": 14.99
-   }
+    "price": 4.99
+   },
+   "wideRelease": "2026-05-08",
+   "categories": [
+    "Visual Effects"
+   ]
   },
   {
-   "title": "The Lost Bus",
-   "category": "Visual Effects",
+   "title": "Godzilla Minus Zero",
+   "status": "theaters",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "limitedRelease": "2026-11-03",
+   "wideRelease": "2026-11-06",
+   "categories": [
+    "Visual Effects"
+   ]
+  },
+  {
+   "title": "Digger",
+   "status": "theaters",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "wideRelease": "2026-10-02",
+   "futureRentBuy": {
+    "date": "2026-12-29"
+   },
+   "categories": [
+    "Cinematography",
+    "Makeup & Hairstyling",
+    "Original Score",
+    "Sound",
+    "Visual Effects"
+   ]
+  },
+  {
+   "title": "The Further Mis-Adventures of Cliff Booth",
+   "status": "theaters",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "limitedRelease": "2026-11-25",
+   "futureStreaming": {
+    "service": "Netflix",
+    "date": "2026-12-23"
+   },
+   "categories": [
+    "Cinematography",
+    "Makeup & Hairstyling",
+    "Sound"
+   ]
+  },
+  {
+   "title": "Behemoth!",
+   "status": "theaters",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "wideRelease": "2026-12-04",
+   "categories": [
+    "Original Song",
+    "Sound"
+   ]
+  },
+  {
+   "title": "Ebenezer",
+   "status": "theaters",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "wideRelease": "2026-11-13",
+   "futureRentBuy": {
+    "date": "2026-12-29"
+   },
+   "categories": [
+    "Makeup & Hairstyling"
+   ]
+  },
+  {
+   "title": "Obsession",
+   "status": "streaming",
+   "subscription": [
+    "Netflix"
+   ],
+   "lowestRent": {
+    "price": 5.99
+   },
+   "lowestBuy": null,
+   "wideRelease": "2026-05-15",
+   "categories": [
+    "Original Score"
+   ]
+  },
+  {
+   "title": "Wildwood",
+   "status": "streaming",
+   "subscription": [],
+   "lowestRent": {
+    "price": 19.99,
+    "where": "Amazon/Apple TV/Fandango at Home"
+   },
+   "lowestBuy": {
+    "price": 24.99,
+    "where": "Amazon Video"
+   },
+   "categories": [
+    "Cinematography",
+    "Original Score",
+    "Original Song",
+    "Visual Effects"
+   ]
+  },
+  {
+   "title": "Wicker",
+   "status": "streaming",
+   "subscription": [],
+   "lowestRent": {
+    "price": 19.99,
+    "where": "Apple TV/Amazon/Fandango at Home"
+   },
+   "lowestBuy": {
+    "price": 24.99,
+    "where": "Apple TV/Amazon/Fandango at Home"
+   },
+   "categories": [
+    "Makeup & Hairstyling",
+    "Original Score"
+   ]
+  },
+  {
+   "title": "Tenzing",
    "status": "streaming",
    "subscription": [
     "Apple TV"
    ],
    "lowestRent": null,
-   "lowestBuy": null
+   "lowestBuy": null,
+   "categories": [
+    "Original Score"
+   ]
+  },
+  {
+   "title": "You Can See Everything",
+   "status": "unverified",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Cinematography",
+    "Documentary Feature",
+    "Original Score"
+   ]
+  },
+  {
+   "title": "Your Mother Your Mother Your Mother",
+   "status": "streaming",
+   "subscription": [
+    "MGM+",
+    "Philo"
+   ],
+   "lowestRent": {
+    "price": 5.99,
+    "where": "Prime Video/Apple TV"
+   },
+   "lowestBuy": {
+    "price": 9.99,
+    "where": "Prime Video"
+   },
+   "limitedRelease": "2026-09-25",
+   "categories": [
+    "Cinematography",
+    "Original Score",
+    "Original Song"
+   ]
+  },
+  {
+   "title": "Werwulf",
+   "status": "upcoming",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Cinematography",
+    "Makeup & Hairstyling"
+   ]
+  },
+  {
+   "title": "Wild Horse Nine",
+   "status": "theaters",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "limitedRelease": "2026-11-06",
+   "categories": [
+    "Casting",
+    "Cinematography",
+    "Original Score"
+   ]
+  },
+  {
+   "title": "Tuner",
+   "status": "streaming",
+   "subscription": [],
+   "lowestRent": {
+    "price": 4.99,
+    "where": "Apple TV/Amazon"
+   },
+   "lowestBuy": {
+    "price": 14.99,
+    "where": "Prime Video/Apple TV"
+   },
+   "categories": [
+    "Sound"
+   ]
+  },
+  {
+   "title": "Queen at Sea",
+   "status": "streaming",
+   "subscription": [],
+   "lowestRent": {
+    "price": 6.99,
+    "where": "Prime Video"
+   },
+   "lowestBuy": {
+    "price": 14.99,
+    "where": "Prime Video"
+   },
+   "categories": [
+    "Cinematography"
+   ]
+  },
+  {
+   "title": "Primetime",
+   "status": "unverified",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Cinematography"
+   ]
+  },
+  {
+   "title": "Paper Tiger",
+   "status": "streaming",
+   "subscription": [],
+   "lowestRent": {
+    "price": 19.99,
+    "where": "Prime Video/Apple TV"
+   },
+   "lowestBuy": {
+    "price": 24.99,
+    "where": "Prime Video"
+   },
+   "categories": [
+    "Cinematography"
+   ]
+  },
+  {
+   "title": "Heart of the Beast",
+   "status": "streaming",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "limitedRelease": "2026-09-25",
+   "futureStreaming": {
+    "service": "Paramount+",
+    "date": "2026-12-24"
+   },
+   "categories": [
+    "Visual Effects"
+   ]
+  },
+  {
+   "title": "The Invite",
+   "status": "streaming",
+   "subscription": [
+    "HBO Max"
+   ],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Original Score"
+   ]
+  },
+  {
+   "title": "The Eyes of Ghana",
+   "status": "unavailable",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Original Score"
+   ]
+  },
+  {
+   "title": "The Debut",
+   "status": "theaters",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "limitedRelease": "2026-12-11",
+   "wideRelease": "2026-12-24",
+   "categories": [
+    "Casting",
+    "Original Score",
+    "Original Song"
+   ]
+  },
+  {
+   "title": "Artificial",
+   "status": "theaters",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Original Score",
+    "Original Song"
+   ]
+  },
+  {
+   "title": "By Any Means",
+   "status": "streaming",
+   "subscription": [
+    "Paramount+"
+   ],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Original Song"
+   ]
+  },
+  {
+   "title": "Gregg Allman: The Music of My Soul",
+   "status": "unverified",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Original Song"
+   ]
+  },
+  {
+   "title": "Linda Perry: Let It Die Here",
+   "status": "streaming",
+   "subscription": [
+    "Hulu"
+   ],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Original Song"
+   ]
+  },
+  {
+   "title": "Maserati: The Brothers",
+   "status": "upcoming",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "limitedRelease": "2027-01-29",
+   "categories": [
+    "Original Song"
+   ]
+  },
+  {
+   "title": "Adult Supervision",
+   "status": "upcoming",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "International Feature"
+   ]
+  },
+  {
+   "title": "All of a Sudden",
+   "status": "theaters",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "limitedRelease": "2026-11-25",
+   "categories": [
+    "Cinematography",
+    "International Feature"
+   ]
+  },
+  {
+   "title": "Ben'Imana",
+   "status": "upcoming",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "International Feature"
+   ]
+  },
+  {
+   "title": "Coward",
+   "status": "upcoming",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "International Feature"
+   ]
+  },
+  {
+   "title": "The Dreamed Adventure",
+   "status": "upcoming",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "International Feature"
+   ]
+  },
+  {
+   "title": "Fatherland",
+   "status": "theaters",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "limitedRelease": "2026-10-23",
+   "categories": [
+    "Cinematography",
+    "International Feature",
+    "Makeup & Hairstyling"
+   ]
+  },
+  {
+   "title": "Filipiñana",
+   "status": "streaming",
+   "subscription": [
+    "Kino Film Collection (Prime Video Channel)"
+   ],
+   "lowestRent": {
+    "price": 5.99,
+    "where": "Prime Video/Fandango at Home"
+   },
+   "lowestBuy": {
+    "price": 12.99,
+    "where": "Prime Video/Fandango at Home"
+   },
+   "categories": [
+    "International Feature"
+   ]
+  },
+  {
+   "title": "Fjord",
+   "status": "unverified",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "limitedRelease": "2026-10-09",
+   "categories": [
+    "Casting",
+    "Cinematography",
+    "International Feature"
+   ]
+  },
+  {
+   "title": "La Bola Negra",
+   "status": "streaming",
+   "subscription": [
+    "Netflix"
+   ],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Casting",
+    "Cinematography",
+    "International Feature",
+    "Original Score",
+    "Original Song"
+   ]
+  },
+  {
+   "title": "Minotaur",
+   "status": "theaters",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "limitedRelease": "2026-11-20",
+   "categories": [
+    "International Feature"
+   ]
+  },
+  {
+   "title": "Once upon a Time in the Middle East",
+   "status": "upcoming",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "International Feature"
+   ]
+  },
+  {
+   "title": "Possible Love",
+   "status": "streaming",
+   "subscription": [
+    "Netflix"
+   ],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "limitedRelease": "2026-10-23",
+   "categories": [
+    "International Feature"
+   ]
+  },
+  {
+   "title": "Rehearsals for a Revolution",
+   "status": "upcoming",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "limitedRelease": "2027-01-08",
+   "categories": [
+    "Documentary Feature",
+    "International Feature"
+   ]
+  },
+  {
+   "title": "Rose",
+   "status": "upcoming",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Cinematography",
+    "International Feature"
+   ]
+  },
+  {
+   "title": "Woman Unknown",
+   "status": "upcoming",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "International Feature"
+   ]
+  },
+  {
+   "title": "American Doctor",
+   "status": "streaming",
+   "subscription": [],
+   "lowestRent": {
+    "price": 5.99,
+    "where": "Amazon/Apple TV/Fandango at Home"
+   },
+   "lowestBuy": {
+    "price": 14.99,
+    "where": "Prime Video"
+   },
+   "categories": [
+    "Documentary Feature"
+   ]
+  },
+  {
+   "title": "Ask E. Jean",
+   "status": "streaming",
+   "subscription": [],
+   "lowestRent": {
+    "price": 4.99,
+    "where": "Apple TV/Prime Video"
+   },
+   "lowestBuy": {
+    "price": 14.99,
+    "where": "Apple TV/Prime Video"
+   },
+   "categories": [
+    "Documentary Feature"
+   ]
+  },
+  {
+   "title": "The Bend in the River",
+   "status": "streaming",
+   "subscription": [
+    "Netflix"
+   ],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Documentary Feature"
+   ]
+  },
+  {
+   "title": "Birds of War",
+   "status": "theaters",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "limitedRelease": "2026-11-04",
+   "categories": [
+    "Documentary Feature"
+   ]
+  },
+  {
+   "title": "14th",
+   "status": "streaming",
+   "subscription": [
+    "Netflix"
+   ],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "limitedRelease": "2026-11-27",
+   "categories": [
+    "Documentary Feature"
+   ]
+  },
+  {
+   "title": "A Fox under a Pink Moon",
+   "status": "unverified",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Documentary Feature"
+   ]
+  },
+  {
+   "title": "Musk",
+   "status": "streaming",
+   "subscription": [],
+   "lowestRent": {
+    "price": 9.99,
+    "where": "Prime Video"
+   },
+   "lowestBuy": {
+    "price": 14.99,
+    "where": "Prime Video"
+   },
+   "categories": [
+    "Documentary Feature"
+   ]
+  },
+  {
+   "title": "NAZA",
+   "status": "streaming",
+   "subscription": [
+    "The Guardian (free)",
+    "YouTube (free)"
+   ],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "limitedRelease": "2026-09-30",
+   "wideRelease": "2026-10-09",
+   "categories": [
+    "Documentary Feature"
+   ]
+  },
+  {
+   "title": "Once upon a Time in Harlem",
+   "status": "theaters",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "limitedRelease": "2026-10-16",
+   "categories": [
+    "Documentary Feature"
+   ]
+  },
+  {
+   "title": "One in a Million",
+   "status": "streaming",
+   "subscription": [
+    "YouTube (free, FRONTLINE)",
+    "PBS app (free)"
+   ],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Documentary Feature"
+   ]
+  },
+  {
+   "title": "Remake",
+   "status": "streaming",
+   "subscription": [
+    "MUBI"
+   ],
+   "lowestRent": {
+    "price": 5.99,
+    "where": "Apple TV"
+   },
+   "lowestBuy": {
+    "price": 14.99,
+    "where": "Apple TV/Prime Video"
+   },
+   "categories": [
+    "Documentary Feature"
+   ]
+  },
+  {
+   "title": "Steal This Story, Please!",
+   "status": "streaming",
+   "subscription": [],
+   "lowestRent": {
+    "price": 5.99,
+    "where": "Prime Video"
+   },
+   "lowestBuy": {
+    "price": 14.99,
+    "where": "Prime Video/Apple TV"
+   },
+   "limitedRelease": "2026-04-10",
+   "categories": [
+    "Documentary Feature"
+   ]
+  },
+  {
+   "title": "To Hold a Mountain",
+   "status": "upcoming",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "limitedRelease": "2026-12-16",
+   "categories": [
+    "Documentary Feature"
+   ]
+  },
+  {
+   "title": "Being Heumann",
+   "status": "streaming",
+   "subscription": [
+    "Apple TV"
+   ],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "limitedRelease": "2026-11-06",
+   "categories": [
+    "Casting"
+   ]
+  },
+  {
+   "title": "Clarissa",
+   "status": "upcoming",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "limitedRelease": "2026-12-18",
+   "wideRelease": "2027-01-22",
+   "categories": [
+    "Casting"
+   ]
+  },
+  {
+   "title": "Club Kid",
+   "status": "theaters",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "limitedRelease": "2026-11-06",
+   "futureRentBuy": {
+    "date": "2026-12-22"
+   },
+   "categories": [
+    "Casting"
+   ]
+  },
+  {
+   "title": "Elsinore",
+   "status": "theaters",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "limitedRelease": "2026-11-20",
+   "wideRelease": "2026-12-11",
+   "categories": [
+    "Casting"
+   ]
+  },
+  {
+   "title": "I Play Rocky",
+   "status": "streaming",
+   "subscription": [],
+   "lowestRent": {
+    "price": 19.99,
+    "where": "Prime Video/Apple TV/Fandango at Home"
+   },
+   "lowestBuy": {
+    "price": 24.99,
+    "where": "Prime Video/Apple TV/Fandango at Home"
+   },
+   "limitedRelease": "2026-11-06",
+   "wideRelease": "2026-11-20",
+   "categories": [
+    "Casting"
+   ]
+  },
+  {
+   "title": "Apart",
+   "status": "unavailable",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Animated Short Film"
+   ]
+  },
+  {
+   "title": "Because Today Is Saturday",
+   "status": "unavailable",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Animated Short Film"
+   ]
+  },
+  {
+   "title": "Danse Macabre",
+   "status": "unavailable",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Animated Short Film"
+   ]
+  },
+  {
+   "title": "Gauze",
+   "status": "unavailable",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Animated Short Film"
+   ]
+  },
+  {
+   "title": "Pigeons",
+   "status": "unavailable",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Animated Short Film"
+   ]
+  },
+  {
+   "title": "Please",
+   "status": "unavailable",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Animated Short Film"
+   ]
+  },
+  {
+   "title": "Saba",
+   "status": "unavailable",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Animated Short Film"
+   ]
+  },
+  {
+   "title": "When the Sea Was Calm",
+   "status": "unavailable",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Animated Short Film"
+   ]
+  },
+  {
+   "title": "The End",
+   "status": "unavailable",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Animated Short Film"
+   ]
+  },
+  {
+   "title": "Daughters of the Late Colonel",
+   "status": "streaming",
+   "subscription": [
+    "Eventive (rental)"
+   ],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Animated Short Film"
+   ]
+  },
+  {
+   "title": "18 Months",
+   "status": "streaming",
+   "subscription": [
+    "YouTube (free)"
+   ],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Animated Short Film"
+   ]
+  },
+  {
+   "title": "God Is Shy",
+   "status": "streaming",
+   "subscription": [
+    "MUBI"
+   ],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Animated Short Film"
+   ]
+  },
+  {
+   "title": "Living with a Visionary",
+   "status": "streaming",
+   "subscription": [
+    "NYT Op-Docs (free)",
+    "YouTube (free)",
+    "Vimeo (free)"
+   ],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Animated Short Film"
+   ]
+  },
+  {
+   "title": "Paper Trail",
+   "status": "streaming",
+   "subscription": [
+    "Vimeo (free)"
+   ],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Animated Short Film"
+   ]
+  },
+  {
+   "title": "The Undying Pain of Existence",
+   "status": "streaming",
+   "subscription": [
+    "YouTube (free)"
+   ],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Animated Short Film"
+   ]
+  },
+  {
+   "title": "Agapito",
+   "status": "streaming",
+   "subscription": [
+    "YouTube (free)"
+   ],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Live Action Short"
+   ]
+  },
+  {
+   "title": "Agnès",
+   "status": "streaming",
+   "subscription": [
+    "MUBI"
+   ],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Live Action Short"
+   ]
+  },
+  {
+   "title": "Callback",
+   "status": "streaming",
+   "subscription": [
+    "YouTube (free)"
+   ],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Live Action Short"
+   ]
+  },
+  {
+   "title": "Close Your Eyes Hind",
+   "status": "unavailable",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Live Action Short"
+   ]
+  },
+  {
+   "title": "Coyotes",
+   "status": "unavailable",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Live Action Short"
+   ]
+  },
+  {
+   "title": "The Dragon Letter",
+   "status": "streaming",
+   "subscription": [
+    "Plex (free)"
+   ],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Live Action Short"
+   ]
+  },
+  {
+   "title": "A Family Woman",
+   "status": "unavailable",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Live Action Short"
+   ]
+  },
+  {
+   "title": "Flesh Impact",
+   "status": "unavailable",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Live Action Short"
+   ]
+  },
+  {
+   "title": "For the Opponents",
+   "status": "unavailable",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Live Action Short"
+   ]
+  },
+  {
+   "title": "Getar Hero",
+   "status": "unavailable",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Live Action Short"
+   ]
+  },
+  {
+   "title": "I Will Be Alright",
+   "status": "unavailable",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Live Action Short"
+   ]
+  },
+  {
+   "title": "Trio",
+   "status": "unavailable",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Live Action Short"
+   ]
+  },
+  {
+   "title": "We Were Here",
+   "status": "unavailable",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Live Action Short"
+   ]
+  },
+  {
+   "title": "Jazz Infernal",
+   "status": "streaming",
+   "subscription": [
+    "Vimeo (free)"
+   ],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Live Action Short"
+   ]
+  },
+  {
+   "title": "Kiloran Bay",
+   "status": "streaming",
+   "subscription": [
+    "MUBI"
+   ],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Live Action Short"
+   ]
+  },
+  {
+   "title": "Allies in Exile",
+   "status": "streaming",
+   "subscription": [
+    "The New Yorker (free)",
+    "YouTube (free)"
+   ],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Documentary Short"
+   ]
+  },
+  {
+   "title": "The Baddest Speechwriter of All",
+   "status": "streaming",
+   "subscription": [
+    "Netflix"
+   ],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "wideRelease": "2026-12-08",
+   "categories": [
+    "Documentary Short"
+   ]
+  },
+  {
+   "title": "The Boys and the Bees",
+   "status": "streaming",
+   "subscription": [
+    "PBS (free)"
+   ],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Documentary Short"
+   ]
+  },
+  {
+   "title": "A Derailment",
+   "status": "streaming",
+   "subscription": [
+    "YouTube (free)",
+    "PBS POV (free)"
+   ],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Documentary Short"
+   ]
+  },
+  {
+   "title": "Free Joan Little",
+   "status": "unavailable",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Documentary Short"
+   ]
+  },
+  {
+   "title": "The Hotline",
+   "status": "streaming",
+   "subscription": [
+    "Hulu"
+   ],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Documentary Short"
+   ]
+  },
+  {
+   "title": "Listen",
+   "status": "streaming",
+   "subscription": [
+    "NYT Op-Docs (free)",
+    "YouTube (free)"
+   ],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Documentary Short"
+   ]
+  },
+  {
+   "title": "A Month in Minnesota",
+   "status": "unavailable",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Documentary Short"
+   ]
+  },
+  {
+   "title": "One Last Order",
+   "status": "streaming",
+   "subscription": [
+    "Netflix"
+   ],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "wideRelease": "2026-11-24",
+   "categories": [
+    "Documentary Short"
+   ]
+  },
+  {
+   "title": "An Open Field",
+   "status": "upcoming",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Documentary Short"
+   ]
+  },
+  {
+   "title": "Outposts: Nothing Here Is Yours",
+   "status": "unavailable",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Documentary Short"
+   ]
+  },
+  {
+   "title": "Some Kind of Refuge",
+   "status": "unavailable",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Documentary Short"
+   ]
+  },
+  {
+   "title": "They're Here",
+   "status": "upcoming",
+   "subscription": [],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Documentary Short"
+   ]
+  },
+  {
+   "title": "The Tuners",
+   "status": "streaming",
+   "subscription": [
+    "NYT Op-Docs (free)",
+    "YouTube (free)"
+   ],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Documentary Short"
+   ]
+  },
+  {
+   "title": "Water Cooler",
+   "status": "streaming",
+   "subscription": [
+    "IDA Documentary Screening Series (free, limited window)"
+   ],
+   "lowestRent": null,
+   "lowestBuy": null,
+   "categories": [
+    "Documentary Short"
+   ]
   }
  ]
 };
