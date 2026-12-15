@@ -82,7 +82,7 @@ const num = o => o ? o.price : null;
 const dt = d => d || null;
 
 const future = f => [
-  f.futureStreaming && `Coming to ${esc(f.futureStreaming.service)} ${date(f.futureStreaming.date)}`,
+  f.futureStreaming && `Coming to ${esc(f.futureStreaming.service)}${f.futureStreaming.date ? " " + date(f.futureStreaming.date) : ""}`,
   f.futureRentBuy && `Rent/buy ${date(f.futureRentBuy.date)}`
 ].filter(Boolean).map(t => `<div class="future">${t}</div>`).join('');
 

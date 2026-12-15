@@ -2,7 +2,7 @@
 // status: "streaming" | "theaters" | "upcoming" | "unavailable" | "unverified"
 // Prices are USD, lowest found (JustWatch US snippets and retailer pages); null = no rent/buy option found.
 // "unavailable" for shorts means no public US access was found (often festival-only).
-// Research cutoff: 2026-12-15. Re-verify on justwatch.com/us before publishing.
+// Research cutoff: 2026-12-15; re-verified against JustWatch US and retailer pages. Prices drift, so re-check before watching.
 window.OSCAR_DATA = {
  "year": 2027,
  "asOf": "2026-12-15",
@@ -96,7 +96,10 @@ window.OSCAR_DATA = {
     "price": 5.99,
     "where": "Amazon/Apple TV"
    },
-   "lowestBuy": null,
+   "lowestBuy": {
+    "price": 9.99,
+    "where": "Prime Video"
+   },
    "wideRelease": "2026-06-19",
    "categories": [
     "Original Score",
@@ -127,10 +130,11 @@ window.OSCAR_DATA = {
     "Starz"
    ],
    "lowestRent": {
-    "price": 5.99
+    "price": 6.99,
+    "where": "Prime Video"
    },
    "lowestBuy": {
-    "price": 19.99,
+    "price": 9.99,
     "where": "Prime Video"
    },
    "wideRelease": "2026-04-24",
@@ -188,7 +192,7 @@ window.OSCAR_DATA = {
     "where": "Prime Video"
    },
    "lowestBuy": {
-    "price": 9.99,
+    "price": 19.99,
     "where": "Prime Video"
    },
    "wideRelease": "2026-05-01",
@@ -217,7 +221,10 @@ window.OSCAR_DATA = {
    "lowestRent": {
     "price": 4.99
    },
-   "lowestBuy": null,
+   "lowestBuy": {
+    "price": 5,
+    "where": "Fandango at Home"
+   },
    "wideRelease": "2026-03-06",
    "categories": [
     "Cinematography",
@@ -340,7 +347,9 @@ window.OSCAR_DATA = {
    "lowestRent": {
     "price": 5.99
    },
-   "lowestBuy": null,
+   "lowestBuy": {
+    "price": 9.99
+   },
    "wideRelease": "2026-05-15",
    "categories": [
     "Original Score"
@@ -396,10 +405,16 @@ window.OSCAR_DATA = {
   },
   {
    "title": "You Can See Everything",
-   "status": "unverified",
+   "status": "streaming",
    "subscription": [],
-   "lowestRent": null,
-   "lowestBuy": null,
+   "lowestRent": {
+    "price": 19.99,
+    "where": "Prime Video / Apple TV"
+   },
+   "lowestBuy": {
+    "price": 24.99,
+    "where": "Prime Video / Apple TV"
+   },
    "categories": [
     "Cinematography",
     "Documentary Feature",
@@ -437,7 +452,8 @@ window.OSCAR_DATA = {
    "categories": [
     "Cinematography",
     "Makeup & Hairstyling"
-   ]
+   ],
+   "limitedRelease": "2026-12-25"
   },
   {
    "title": "Wild Horse Nine",
@@ -445,17 +461,19 @@ window.OSCAR_DATA = {
    "subscription": [],
    "lowestRent": null,
    "lowestBuy": null,
-   "limitedRelease": "2026-11-06",
    "categories": [
     "Casting",
     "Cinematography",
     "Original Score"
-   ]
+   ],
+   "wideRelease": "2026-11-06"
   },
   {
    "title": "Tuner",
    "status": "streaming",
-   "subscription": [],
+   "subscription": [
+    "Paramount+"
+   ],
    "lowestRent": {
     "price": 4.99,
     "where": "Apple TV/Amazon"
@@ -486,13 +504,20 @@ window.OSCAR_DATA = {
   },
   {
    "title": "Primetime",
-   "status": "unverified",
+   "status": "streaming",
    "subscription": [],
-   "lowestRent": null,
-   "lowestBuy": null,
+   "lowestRent": {
+    "price": 9.99,
+    "where": "Prime Video"
+   },
+   "lowestBuy": {
+    "price": 19.99,
+    "where": "Prime Video"
+   },
    "categories": [
     "Cinematography"
-   ]
+   ],
+   "wideRelease": "2026-09-25"
   },
   {
    "title": "Paper Tiger",
@@ -508,7 +533,9 @@ window.OSCAR_DATA = {
    },
    "categories": [
     "Cinematography"
-   ]
+   ],
+   "limitedRelease": "2026-11-13",
+   "wideRelease": "2026-11-20"
   },
   {
    "title": "Heart of the Beast",
@@ -539,8 +566,10 @@ window.OSCAR_DATA = {
   },
   {
    "title": "The Eyes of Ghana",
-   "status": "unavailable",
-   "subscription": [],
+   "status": "streaming",
+   "subscription": [
+    "YouTube (free)"
+   ],
    "lowestRent": null,
    "lowestBuy": null,
    "categories": [
@@ -563,14 +592,16 @@ window.OSCAR_DATA = {
   },
   {
    "title": "Artificial",
-   "status": "theaters",
+   "status": "upcoming",
    "subscription": [],
    "lowestRent": null,
    "lowestBuy": null,
    "categories": [
     "Original Score",
     "Original Song"
-   ]
+   ],
+   "limitedRelease": "2026-12-25",
+   "wideRelease": "2027-01-08"
   },
   {
    "title": "By Any Means",
@@ -586,10 +617,14 @@ window.OSCAR_DATA = {
   },
   {
    "title": "Gregg Allman: The Music of My Soul",
-   "status": "unverified",
+   "status": "streaming",
    "subscription": [],
-   "lowestRent": null,
-   "lowestBuy": null,
+   "lowestRent": {
+    "price": 4.99
+   },
+   "lowestBuy": {
+    "price": 9.99
+   },
    "categories": [
     "Original Song"
    ]
@@ -657,7 +692,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "International Feature"
-   ]
+   ],
+   "limitedRelease": "2026-12-25"
   },
   {
    "title": "The Dreamed Adventure",
@@ -667,7 +703,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "International Feature"
-   ]
+   ],
+   "limitedRelease": "2027-03-19"
   },
   {
    "title": "Fatherland",
@@ -702,10 +739,16 @@ window.OSCAR_DATA = {
   },
   {
    "title": "Fjord",
-   "status": "unverified",
+   "status": "streaming",
    "subscription": [],
-   "lowestRent": null,
-   "lowestBuy": null,
+   "lowestRent": {
+    "price": 9.99,
+    "where": "Prime Video"
+   },
+   "lowestBuy": {
+    "price": 19.99,
+    "where": "Prime Video"
+   },
    "limitedRelease": "2026-10-09",
    "categories": [
     "Casting",
@@ -742,13 +785,14 @@ window.OSCAR_DATA = {
   },
   {
    "title": "Once upon a Time in the Middle East",
-   "status": "upcoming",
+   "status": "unverified",
    "subscription": [],
    "lowestRent": null,
    "lowestBuy": null,
    "categories": [
     "International Feature"
-   ]
+   ],
+   "limitedRelease": "2026-10-09"
   },
   {
    "title": "Possible Love",
@@ -805,8 +849,7 @@ window.OSCAR_DATA = {
     "where": "Amazon/Apple TV/Fandango at Home"
    },
    "lowestBuy": {
-    "price": 14.99,
-    "where": "Prime Video"
+    "price": 12.99
    },
    "categories": [
     "Documentary Feature"
@@ -817,8 +860,7 @@ window.OSCAR_DATA = {
    "status": "streaming",
    "subscription": [],
    "lowestRent": {
-    "price": 4.99,
-    "where": "Apple TV/Prime Video"
+    "price": 3.99
    },
    "lowestBuy": {
     "price": 14.99,
@@ -866,13 +908,14 @@ window.OSCAR_DATA = {
   },
   {
    "title": "A Fox under a Pink Moon",
-   "status": "unverified",
+   "status": "theaters",
    "subscription": [],
    "lowestRent": null,
    "lowestBuy": null,
    "categories": [
     "Documentary Feature"
-   ]
+   ],
+   "limitedRelease": "2026-12-02"
   },
   {
    "title": "Musk",
@@ -899,8 +942,6 @@ window.OSCAR_DATA = {
    ],
    "lowestRent": null,
    "lowestBuy": null,
-   "limitedRelease": "2026-09-30",
-   "wideRelease": "2026-10-09",
    "categories": [
     "Documentary Feature"
    ]
@@ -936,12 +977,11 @@ window.OSCAR_DATA = {
     "MUBI"
    ],
    "lowestRent": {
-    "price": 5.99,
+    "price": 4.99,
     "where": "Apple TV"
    },
    "lowestBuy": {
-    "price": 14.99,
-    "where": "Apple TV/Prime Video"
+    "price": 12.99
    },
    "categories": [
     "Documentary Feature"
@@ -956,8 +996,8 @@ window.OSCAR_DATA = {
     "where": "Prime Video"
    },
    "lowestBuy": {
-    "price": 14.99,
-    "where": "Prime Video/Apple TV"
+    "price": 12.99,
+    "where": "Fandango at Home"
    },
    "limitedRelease": "2026-04-10",
    "categories": [
@@ -973,7 +1013,11 @@ window.OSCAR_DATA = {
    "limitedRelease": "2026-12-16",
    "categories": [
     "Documentary Feature"
-   ]
+   ],
+   "futureStreaming": {
+    "service": "HBO (early 2027)",
+    "date": null
+   }
   },
   {
    "title": "Being Heumann",
@@ -1076,8 +1120,10 @@ window.OSCAR_DATA = {
   },
   {
    "title": "Gauze",
-   "status": "unavailable",
-   "subscription": [],
+   "status": "streaming",
+   "subscription": [
+    "YouTube (free)"
+   ],
    "lowestRent": null,
    "lowestBuy": null,
    "categories": [
@@ -1212,7 +1258,7 @@ window.OSCAR_DATA = {
    "title": "Agapito",
    "status": "streaming",
    "subscription": [
-    "YouTube (free)"
+    "MUBI"
    ],
    "lowestRent": null,
    "lowestBuy": null,
@@ -1222,10 +1268,8 @@ window.OSCAR_DATA = {
   },
   {
    "title": "Agnès",
-   "status": "streaming",
-   "subscription": [
-    "MUBI"
-   ],
+   "status": "unverified",
+   "subscription": [],
    "lowestRent": null,
    "lowestBuy": null,
    "categories": [
@@ -1338,8 +1382,11 @@ window.OSCAR_DATA = {
   },
   {
    "title": "We Were Here",
-   "status": "unavailable",
-   "subscription": [],
+   "status": "streaming",
+   "subscription": [
+    "The New Yorker (free)",
+    "YouTube (free)"
+   ],
    "lowestRent": null,
    "lowestBuy": null,
    "categories": [
@@ -1435,7 +1482,7 @@ window.OSCAR_DATA = {
    "title": "The Hotline",
    "status": "streaming",
    "subscription": [
-    "Hulu"
+    "HBO Max"
    ],
    "lowestRent": null,
    "lowestBuy": null,
@@ -1458,13 +1505,14 @@ window.OSCAR_DATA = {
   },
   {
    "title": "A Month in Minnesota",
-   "status": "unavailable",
+   "status": "theaters",
    "subscription": [],
    "lowestRent": null,
    "lowestBuy": null,
    "categories": [
     "Documentary Short"
-   ]
+   ],
+   "limitedRelease": "2026-12-12"
   },
   {
    "title": "One Last Order",
@@ -1481,13 +1529,16 @@ window.OSCAR_DATA = {
   },
   {
    "title": "An Open Field",
-   "status": "upcoming",
-   "subscription": [],
+   "status": "streaming",
+   "subscription": [
+    "Netflix"
+   ],
    "lowestRent": null,
    "lowestBuy": null,
    "categories": [
     "Documentary Short"
-   ]
+   ],
+   "wideRelease": "2026-12-01"
   },
   {
    "title": "Outposts: Nothing Here Is Yours",
@@ -1517,7 +1568,11 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Documentary Short"
-   ]
+   ],
+   "futureStreaming": {
+    "service": "HBO Max",
+    "date": "2026-12-29"
+   }
   },
   {
    "title": "The Tuners",
