@@ -28,7 +28,8 @@ window.OSCAR_DATA = {
     "Original Score",
     "Sound",
     "Visual Effects"
-   ]
+   ],
+   "runtime": 156
   },
   {
    "title": "The Odyssey",
@@ -48,7 +49,8 @@ window.OSCAR_DATA = {
     "Original Song",
     "Sound",
     "Visual Effects"
-   ]
+   ],
+   "runtime": 173
   },
   {
    "title": "Dune: Part Three",
@@ -63,7 +65,8 @@ window.OSCAR_DATA = {
     "Original Score",
     "Sound",
     "Visual Effects"
-   ]
+   ],
+   "runtime": 150
   },
   {
    "title": "Disclosure Day",
@@ -84,7 +87,8 @@ window.OSCAR_DATA = {
     "Cinematography",
     "Original Score",
     "Sound"
-   ]
+   ],
+   "runtime": 145
   },
   {
    "title": "Toy Story 5",
@@ -104,7 +108,8 @@ window.OSCAR_DATA = {
    "categories": [
     "Original Score",
     "Original Song"
-   ]
+   ],
+   "runtime": 102
   },
   {
    "title": "Wuthering Heights",
@@ -121,7 +126,8 @@ window.OSCAR_DATA = {
    "categories": [
     "Original Score",
     "Original Song"
-   ]
+   ],
+   "runtime": 136
   },
   {
    "title": "Michael",
@@ -141,7 +147,8 @@ window.OSCAR_DATA = {
    "categories": [
     "Makeup & Hairstyling",
     "Sound"
-   ]
+   ],
+   "runtime": 127
   },
   {
    "title": "Spider-Man: Brand New Day",
@@ -159,7 +166,8 @@ window.OSCAR_DATA = {
    "categories": [
     "Sound",
     "Visual Effects"
-   ]
+   ],
+   "runtime": 145
   },
   {
    "title": "Star Wars: The Mandalorian and Grogu",
@@ -178,7 +186,8 @@ window.OSCAR_DATA = {
    "wideRelease": "2026-05-22",
    "categories": [
     "Visual Effects"
-   ]
+   ],
+   "runtime": 132
   },
   {
    "title": "The Devil Wears Prada 2",
@@ -198,7 +207,8 @@ window.OSCAR_DATA = {
    "wideRelease": "2026-05-01",
    "categories": [
     "Original Song"
-   ]
+   ],
+   "runtime": 119
   },
   {
    "title": "The Hunger Games: Sunrise on the Reaping",
@@ -209,7 +219,8 @@ window.OSCAR_DATA = {
    "wideRelease": "2026-11-20",
    "categories": [
     "Original Song"
-   ]
+   ],
+   "runtime": 158
   },
   {
    "title": "The Bride!",
@@ -229,7 +240,8 @@ window.OSCAR_DATA = {
    "categories": [
     "Cinematography",
     "Makeup & Hairstyling"
-   ]
+   ],
+   "runtime": 126
   },
   {
    "title": "Coyote vs. Acme",
@@ -246,7 +258,8 @@ window.OSCAR_DATA = {
    "wideRelease": "2026-08-28",
    "categories": [
     "Original Score"
-   ]
+   ],
+   "runtime": 103
   },
   {
    "title": "The Sheep Detectives",
@@ -263,7 +276,8 @@ window.OSCAR_DATA = {
    "wideRelease": "2026-05-08",
    "categories": [
     "Visual Effects"
-   ]
+   ],
+   "runtime": 109
   },
   {
    "title": "Godzilla Minus Zero",
@@ -275,7 +289,8 @@ window.OSCAR_DATA = {
    "wideRelease": "2026-11-06",
    "categories": [
     "Visual Effects"
-   ]
+   ],
+   "runtime": 135
   },
   {
    "title": "Digger",
@@ -293,7 +308,8 @@ window.OSCAR_DATA = {
     "Original Score",
     "Sound",
     "Visual Effects"
-   ]
+   ],
+   "runtime": 129
   },
   {
    "title": "The Further Mis-Adventures of Cliff Booth",
@@ -310,7 +326,8 @@ window.OSCAR_DATA = {
     "Cinematography",
     "Makeup & Hairstyling",
     "Sound"
-   ]
+   ],
+   "runtime": 143
   },
   {
    "title": "Behemoth!",
@@ -322,7 +339,8 @@ window.OSCAR_DATA = {
    "categories": [
     "Original Song",
     "Sound"
-   ]
+   ],
+   "runtime": 126
   },
   {
    "title": "Ebenezer",
@@ -336,7 +354,8 @@ window.OSCAR_DATA = {
    },
    "categories": [
     "Makeup & Hairstyling"
-   ]
+   ],
+   "runtime": 116
   },
   {
    "title": "Obsession",
@@ -353,7 +372,8 @@ window.OSCAR_DATA = {
    "wideRelease": "2026-05-15",
    "categories": [
     "Original Score"
-   ]
+   ],
+   "runtime": 109
   },
   {
    "title": "Wildwood",
@@ -372,7 +392,8 @@ window.OSCAR_DATA = {
     "Original Score",
     "Original Song",
     "Visual Effects"
-   ]
+   ],
+   "runtime": 132
   },
   {
    "title": "Wicker",
@@ -389,7 +410,8 @@ window.OSCAR_DATA = {
    "categories": [
     "Makeup & Hairstyling",
     "Original Score"
-   ]
+   ],
+   "runtime": 105
   },
   {
    "title": "Tenzing",
@@ -401,7 +423,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Original Score"
-   ]
+   ],
+   "runtime": 125
   },
   {
    "title": "You Can See Everything",
@@ -419,7 +442,8 @@ window.OSCAR_DATA = {
     "Cinematography",
     "Documentary Feature",
     "Original Score"
-   ]
+   ],
+   "runtime": 174
   },
   {
    "title": "Your Mother Your Mother Your Mother",
@@ -441,7 +465,8 @@ window.OSCAR_DATA = {
     "Cinematography",
     "Original Score",
     "Original Song"
-   ]
+   ],
+   "runtime": 112
   },
   {
    "title": "Werwulf",
@@ -453,7 +478,8 @@ window.OSCAR_DATA = {
     "Cinematography",
     "Makeup & Hairstyling"
    ],
-   "limitedRelease": "2026-12-25"
+   "limitedRelease": "2026-12-25",
+   "runtime": 120
   },
   {
    "title": "Wild Horse Nine",
@@ -466,7 +492,8 @@ window.OSCAR_DATA = {
     "Cinematography",
     "Original Score"
    ],
-   "wideRelease": "2026-11-06"
+   "wideRelease": "2026-11-06",
+   "runtime": 119
   },
   {
    "title": "Tuner",
@@ -484,7 +511,8 @@ window.OSCAR_DATA = {
    },
    "categories": [
     "Sound"
-   ]
+   ],
+   "runtime": 107
   },
   {
    "title": "Queen at Sea",
@@ -500,7 +528,8 @@ window.OSCAR_DATA = {
    },
    "categories": [
     "Cinematography"
-   ]
+   ],
+   "runtime": 121
   },
   {
    "title": "Primetime",
@@ -517,7 +546,8 @@ window.OSCAR_DATA = {
    "categories": [
     "Cinematography"
    ],
-   "wideRelease": "2026-09-25"
+   "wideRelease": "2026-09-25",
+   "runtime": 109
   },
   {
    "title": "Paper Tiger",
@@ -535,7 +565,8 @@ window.OSCAR_DATA = {
     "Cinematography"
    ],
    "limitedRelease": "2026-11-13",
-   "wideRelease": "2026-11-20"
+   "wideRelease": "2026-11-20",
+   "runtime": 114
   },
   {
    "title": "Heart of the Beast",
@@ -550,7 +581,8 @@ window.OSCAR_DATA = {
    },
    "categories": [
     "Visual Effects"
-   ]
+   ],
+   "runtime": 101
   },
   {
    "title": "The Invite",
@@ -562,7 +594,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Original Score"
-   ]
+   ],
+   "runtime": 107
   },
   {
    "title": "The Eyes of Ghana",
@@ -574,7 +607,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Original Score"
-   ]
+   ],
+   "runtime": 90
   },
   {
    "title": "The Debut",
@@ -601,7 +635,8 @@ window.OSCAR_DATA = {
     "Original Song"
    ],
    "limitedRelease": "2026-12-25",
-   "wideRelease": "2027-01-08"
+   "wideRelease": "2027-01-08",
+   "runtime": 140
   },
   {
    "title": "By Any Means",
@@ -613,7 +648,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Original Song"
-   ]
+   ],
+   "runtime": 107
   },
   {
    "title": "Gregg Allman: The Music of My Soul",
@@ -627,7 +663,8 @@ window.OSCAR_DATA = {
    },
    "categories": [
     "Original Song"
-   ]
+   ],
+   "runtime": 96
   },
   {
    "title": "Linda Perry: Let It Die Here",
@@ -639,7 +676,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Original Song"
-   ]
+   ],
+   "runtime": 93
   },
   {
    "title": "Maserati: The Brothers",
@@ -650,7 +688,8 @@ window.OSCAR_DATA = {
    "limitedRelease": "2027-01-29",
    "categories": [
     "Original Song"
-   ]
+   ],
+   "runtime": 92
   },
   {
    "title": "Adult Supervision",
@@ -660,7 +699,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "International Feature"
-   ]
+   ],
+   "runtime": 108
   },
   {
    "title": "All of a Sudden",
@@ -672,7 +712,8 @@ window.OSCAR_DATA = {
    "categories": [
     "Cinematography",
     "International Feature"
-   ]
+   ],
+   "runtime": 196
   },
   {
    "title": "Ben'Imana",
@@ -682,7 +723,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "International Feature"
-   ]
+   ],
+   "runtime": 101
   },
   {
    "title": "Coward",
@@ -693,7 +735,8 @@ window.OSCAR_DATA = {
    "categories": [
     "International Feature"
    ],
-   "limitedRelease": "2026-12-25"
+   "limitedRelease": "2026-12-25",
+   "runtime": 120
   },
   {
    "title": "The Dreamed Adventure",
@@ -704,7 +747,8 @@ window.OSCAR_DATA = {
    "categories": [
     "International Feature"
    ],
-   "limitedRelease": "2027-03-19"
+   "limitedRelease": "2027-03-19",
+   "runtime": 167
   },
   {
    "title": "Fatherland",
@@ -717,7 +761,8 @@ window.OSCAR_DATA = {
     "Cinematography",
     "International Feature",
     "Makeup & Hairstyling"
-   ]
+   ],
+   "runtime": 82
   },
   {
    "title": "Filipiñana",
@@ -735,7 +780,8 @@ window.OSCAR_DATA = {
    },
    "categories": [
     "International Feature"
-   ]
+   ],
+   "runtime": 100
   },
   {
    "title": "Fjord",
@@ -754,7 +800,8 @@ window.OSCAR_DATA = {
     "Casting",
     "Cinematography",
     "International Feature"
-   ]
+   ],
+   "runtime": 146
   },
   {
    "title": "La Bola Negra",
@@ -770,7 +817,8 @@ window.OSCAR_DATA = {
     "International Feature",
     "Original Score",
     "Original Song"
-   ]
+   ],
+   "runtime": 155
   },
   {
    "title": "Minotaur",
@@ -781,7 +829,8 @@ window.OSCAR_DATA = {
    "limitedRelease": "2026-11-20",
    "categories": [
     "International Feature"
-   ]
+   ],
+   "runtime": 142
   },
   {
    "title": "Once upon a Time in the Middle East",
@@ -792,7 +841,8 @@ window.OSCAR_DATA = {
    "categories": [
     "International Feature"
    ],
-   "limitedRelease": "2026-10-09"
+   "limitedRelease": "2026-10-09",
+   "runtime": 141
   },
   {
    "title": "Possible Love",
@@ -805,7 +855,8 @@ window.OSCAR_DATA = {
    "limitedRelease": "2026-10-23",
    "categories": [
     "International Feature"
-   ]
+   ],
+   "runtime": 164
   },
   {
    "title": "Rehearsals for a Revolution",
@@ -817,7 +868,8 @@ window.OSCAR_DATA = {
    "categories": [
     "Documentary Feature",
     "International Feature"
-   ]
+   ],
+   "runtime": 95
   },
   {
    "title": "Rose",
@@ -828,7 +880,8 @@ window.OSCAR_DATA = {
    "categories": [
     "Cinematography",
     "International Feature"
-   ]
+   ],
+   "runtime": 105
   },
   {
    "title": "Woman Unknown",
@@ -838,7 +891,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "International Feature"
-   ]
+   ],
+   "runtime": 124
   },
   {
    "title": "American Doctor",
@@ -853,7 +907,8 @@ window.OSCAR_DATA = {
    },
    "categories": [
     "Documentary Feature"
-   ]
+   ],
+   "runtime": 93
   },
   {
    "title": "Ask E. Jean",
@@ -868,7 +923,8 @@ window.OSCAR_DATA = {
    },
    "categories": [
     "Documentary Feature"
-   ]
+   ],
+   "runtime": 91
   },
   {
    "title": "The Bend in the River",
@@ -880,7 +936,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Documentary Feature"
-   ]
+   ],
+   "runtime": 82
   },
   {
    "title": "Birds of War",
@@ -891,7 +948,8 @@ window.OSCAR_DATA = {
    "limitedRelease": "2026-11-04",
    "categories": [
     "Documentary Feature"
-   ]
+   ],
+   "runtime": 88
   },
   {
    "title": "14th",
@@ -904,7 +962,8 @@ window.OSCAR_DATA = {
    "limitedRelease": "2026-11-27",
    "categories": [
     "Documentary Feature"
-   ]
+   ],
+   "runtime": 108
   },
   {
    "title": "A Fox under a Pink Moon",
@@ -915,7 +974,8 @@ window.OSCAR_DATA = {
    "categories": [
     "Documentary Feature"
    ],
-   "limitedRelease": "2026-12-02"
+   "limitedRelease": "2026-12-02",
+   "runtime": 76
   },
   {
    "title": "Musk",
@@ -944,7 +1004,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Documentary Feature"
-   ]
+   ],
+   "runtime": 80
   },
   {
    "title": "Once upon a Time in Harlem",
@@ -955,7 +1016,8 @@ window.OSCAR_DATA = {
    "limitedRelease": "2026-10-16",
    "categories": [
     "Documentary Feature"
-   ]
+   ],
+   "runtime": 100
   },
   {
    "title": "One in a Million",
@@ -968,7 +1030,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Documentary Feature"
-   ]
+   ],
+   "runtime": 100
   },
   {
    "title": "Remake",
@@ -985,7 +1048,8 @@ window.OSCAR_DATA = {
    },
    "categories": [
     "Documentary Feature"
-   ]
+   ],
+   "runtime": 114
   },
   {
    "title": "Steal This Story, Please!",
@@ -1002,7 +1066,8 @@ window.OSCAR_DATA = {
    "limitedRelease": "2026-04-10",
    "categories": [
     "Documentary Feature"
-   ]
+   ],
+   "runtime": 98
   },
   {
    "title": "To Hold a Mountain",
@@ -1017,7 +1082,8 @@ window.OSCAR_DATA = {
    "futureStreaming": {
     "service": "HBO (early 2027)",
     "date": null
-   }
+   },
+   "runtime": 105
   },
   {
    "title": "Being Heumann",
@@ -1030,7 +1096,8 @@ window.OSCAR_DATA = {
    "limitedRelease": "2026-11-06",
    "categories": [
     "Casting"
-   ]
+   ],
+   "runtime": 127
   },
   {
    "title": "Clarissa",
@@ -1042,7 +1109,8 @@ window.OSCAR_DATA = {
    "wideRelease": "2027-01-22",
    "categories": [
     "Casting"
-   ]
+   ],
+   "runtime": 135
   },
   {
    "title": "Club Kid",
@@ -1056,7 +1124,8 @@ window.OSCAR_DATA = {
    },
    "categories": [
     "Casting"
-   ]
+   ],
+   "runtime": 122
   },
   {
    "title": "Elsinore",
@@ -1068,7 +1137,8 @@ window.OSCAR_DATA = {
    "wideRelease": "2026-12-11",
    "categories": [
     "Casting"
-   ]
+   ],
+   "runtime": 111
   },
   {
    "title": "I Play Rocky",
@@ -1086,7 +1156,8 @@ window.OSCAR_DATA = {
    "wideRelease": "2026-11-20",
    "categories": [
     "Casting"
-   ]
+   ],
+   "runtime": 128
   },
   {
    "title": "Apart",
@@ -1096,7 +1167,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Animated Short Film"
-   ]
+   ],
+   "runtime": 19
   },
   {
    "title": "Because Today Is Saturday",
@@ -1106,7 +1178,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Animated Short Film"
-   ]
+   ],
+   "runtime": 12
   },
   {
    "title": "Danse Macabre",
@@ -1116,7 +1189,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Animated Short Film"
-   ]
+   ],
+   "runtime": 5
   },
   {
    "title": "Gauze",
@@ -1128,7 +1202,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Animated Short Film"
-   ]
+   ],
+   "runtime": 8
   },
   {
    "title": "Pigeons",
@@ -1138,7 +1213,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Animated Short Film"
-   ]
+   ],
+   "runtime": 12
   },
   {
    "title": "Please",
@@ -1148,7 +1224,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Animated Short Film"
-   ]
+   ],
+   "runtime": 9
   },
   {
    "title": "Saba",
@@ -1158,7 +1235,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Animated Short Film"
-   ]
+   ],
+   "runtime": 9
   },
   {
    "title": "When the Sea Was Calm",
@@ -1168,7 +1246,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Animated Short Film"
-   ]
+   ],
+   "runtime": 17
   },
   {
    "title": "The End",
@@ -1178,7 +1257,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Animated Short Film"
-   ]
+   ],
+   "runtime": 15
   },
   {
    "title": "Daughters of the Late Colonel",
@@ -1190,7 +1270,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Animated Short Film"
-   ]
+   ],
+   "runtime": 9
   },
   {
    "title": "18 Months",
@@ -1202,7 +1283,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Animated Short Film"
-   ]
+   ],
+   "runtime": 7
   },
   {
    "title": "God Is Shy",
@@ -1214,7 +1296,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Animated Short Film"
-   ]
+   ],
+   "runtime": 15
   },
   {
    "title": "Living with a Visionary",
@@ -1228,7 +1311,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Animated Short Film"
-   ]
+   ],
+   "runtime": 15
   },
   {
    "title": "Paper Trail",
@@ -1240,7 +1324,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Animated Short Film"
-   ]
+   ],
+   "runtime": 14
   },
   {
    "title": "The Undying Pain of Existence",
@@ -1252,7 +1337,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Animated Short Film"
-   ]
+   ],
+   "runtime": 6
   },
   {
    "title": "Agapito",
@@ -1264,7 +1350,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Live Action Short"
-   ]
+   ],
+   "runtime": 15
   },
   {
    "title": "Agnès",
@@ -1274,7 +1361,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Live Action Short"
-   ]
+   ],
+   "runtime": 11
   },
   {
    "title": "Callback",
@@ -1286,7 +1374,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Live Action Short"
-   ]
+   ],
+   "runtime": 16
   },
   {
    "title": "Close Your Eyes Hind",
@@ -1296,7 +1385,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Live Action Short"
-   ]
+   ],
+   "runtime": 32
   },
   {
    "title": "Coyotes",
@@ -1306,7 +1396,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Live Action Short"
-   ]
+   ],
+   "runtime": 21
   },
   {
    "title": "The Dragon Letter",
@@ -1318,7 +1409,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Live Action Short"
-   ]
+   ],
+   "runtime": 14
   },
   {
    "title": "A Family Woman",
@@ -1328,7 +1420,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Live Action Short"
-   ]
+   ],
+   "runtime": 20
   },
   {
    "title": "Flesh Impact",
@@ -1338,7 +1431,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Live Action Short"
-   ]
+   ],
+   "runtime": 17
   },
   {
    "title": "For the Opponents",
@@ -1348,7 +1442,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Live Action Short"
-   ]
+   ],
+   "runtime": 14
   },
   {
    "title": "Getar Hero",
@@ -1358,7 +1453,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Live Action Short"
-   ]
+   ],
+   "runtime": 16
   },
   {
    "title": "I Will Be Alright",
@@ -1368,7 +1464,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Live Action Short"
-   ]
+   ],
+   "runtime": 21
   },
   {
    "title": "Trio",
@@ -1378,7 +1475,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Live Action Short"
-   ]
+   ],
+   "runtime": 4
   },
   {
    "title": "We Were Here",
@@ -1391,7 +1489,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Live Action Short"
-   ]
+   ],
+   "runtime": 11
   },
   {
    "title": "Jazz Infernal",
@@ -1403,7 +1502,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Live Action Short"
-   ]
+   ],
+   "runtime": 16
   },
   {
    "title": "Kiloran Bay",
@@ -1415,7 +1515,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Live Action Short"
-   ]
+   ],
+   "runtime": 13
   },
   {
    "title": "Allies in Exile",
@@ -1428,7 +1529,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Documentary Short"
-   ]
+   ],
+   "runtime": 40
   },
   {
    "title": "The Baddest Speechwriter of All",
@@ -1441,7 +1543,8 @@ window.OSCAR_DATA = {
    "wideRelease": "2026-12-08",
    "categories": [
     "Documentary Short"
-   ]
+   ],
+   "runtime": 29
   },
   {
    "title": "The Boys and the Bees",
@@ -1453,7 +1556,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Documentary Short"
-   ]
+   ],
+   "runtime": 19
   },
   {
    "title": "A Derailment",
@@ -1466,7 +1570,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Documentary Short"
-   ]
+   ],
+   "runtime": 26
   },
   {
    "title": "Free Joan Little",
@@ -1476,7 +1581,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Documentary Short"
-   ]
+   ],
+   "runtime": 36
   },
   {
    "title": "The Hotline",
@@ -1488,7 +1594,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Documentary Short"
-   ]
+   ],
+   "runtime": 35
   },
   {
    "title": "Listen",
@@ -1501,7 +1608,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Documentary Short"
-   ]
+   ],
+   "runtime": 14
   },
   {
    "title": "A Month in Minnesota",
@@ -1512,7 +1620,8 @@ window.OSCAR_DATA = {
    "categories": [
     "Documentary Short"
    ],
-   "limitedRelease": "2026-12-12"
+   "limitedRelease": "2026-12-12",
+   "runtime": 39
   },
   {
    "title": "One Last Order",
@@ -1525,7 +1634,8 @@ window.OSCAR_DATA = {
    "wideRelease": "2026-11-24",
    "categories": [
     "Documentary Short"
-   ]
+   ],
+   "runtime": 21
   },
   {
    "title": "An Open Field",
@@ -1538,7 +1648,8 @@ window.OSCAR_DATA = {
    "categories": [
     "Documentary Short"
    ],
-   "wideRelease": "2026-12-01"
+   "wideRelease": "2026-12-01",
+   "runtime": 39
   },
   {
    "title": "Outposts: Nothing Here Is Yours",
@@ -1548,7 +1659,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Documentary Short"
-   ]
+   ],
+   "runtime": 39
   },
   {
    "title": "Some Kind of Refuge",
@@ -1558,7 +1670,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Documentary Short"
-   ]
+   ],
+   "runtime": 16
   },
   {
    "title": "They're Here",
@@ -1572,7 +1685,8 @@ window.OSCAR_DATA = {
    "futureStreaming": {
     "service": "HBO Max",
     "date": "2026-12-29"
-   }
+   },
+   "runtime": 25
   },
   {
    "title": "The Tuners",
@@ -1585,7 +1699,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Documentary Short"
-   ]
+   ],
+   "runtime": 22
   },
   {
    "title": "Water Cooler",
@@ -1597,7 +1712,8 @@ window.OSCAR_DATA = {
    "lowestBuy": null,
    "categories": [
     "Documentary Short"
-   ]
+   ],
+   "runtime": 12
   }
  ]
 };

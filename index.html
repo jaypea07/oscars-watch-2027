@@ -58,7 +58,10 @@ const saveSorts = () => { try { localStorage.setItem(SORT_KEY, JSON.stringify(so
 const DEFAULT_SORT = { col: 0, dir: 1 };
 
 // Each column: [label, render, sortValue]; the checkbox column is added by table().
+const runtime = m => !m ? dash : (m >= 60 ? `${Math.floor(m / 60)}h ${m % 60}m` : `${m}m`);
+const runtimeCol = ['Runtime', f => runtime(f.runtime), f => f.runtime || null];
 function table(id, cols, rows) {
+  cols = [...cols, runtimeCol]; // appended last so saved sort column indexes stay valid
   if (!rows.length) return '<p class="empty">None.</p>';
   const st = sorts[id];
   const s = st && cols[st.col] && (st.dir === 1 || st.dir === -1) ? st : DEFAULT_SORT;
