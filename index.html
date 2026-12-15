@@ -45,12 +45,17 @@ const KEY = 'oscars-watched-' + D.year;
 let watched = new Set();
 try { watched = new Set(JSON.parse(localStorage.getItem(KEY) || '[]')); } catch (e) {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify([...watched])); } catch (e) {} };
-const sorts = {}; // section id -> { col, dir }
+const SORT_KEY = 'oscars-sorts-' + D.year;
+let sorts = {}; // section id -> { col, dir }; absent means title A–Z
+try { sorts = JSON.parse(localStorage.getItem(SORT_KEY) || '{}') || {}; } catch (e) {}
+const saveSorts = () => { try { localStorage.setItem(SORT_KEY, JSON.stringify(sorts)); } catch (e) {} };
+const DEFAULT_SORT = { col: 0, dir: 1 };
 
 // Each column: [label, render, sortValue]; the checkbox column is added by table().
 function table(id, cols, rows) {
   if (!rows.length) return '<p class="empty">None.</p>';
-  const s = sorts[id];
+  const st = sorts[id];
+  const s = st && cols[st.col] && (st.dir === 1 || st.dir === -1) ? st : DEFAULT_SORT;
   if (s) {
     const key = cols[s.col][2];
     rows = [...rows].sort((a, b) => {
@@ -81,7 +86,7 @@ const future = f => [
   f.futureRentBuy && `Rent/buy ${date(f.futureRentBuy.date)}`
 ].filter(Boolean).map(t => `<div class="future">${t}</div>`).join('');
 
-const filmCol = ['Film', name, f => f.title];
+const filmCol = ['Film', name, f => f.title.toLowerCase()];
 const releaseCols = [filmCol, ['Limited release', f => date(f.limitedRelease), f => dt(f.limitedRelease)], ['Wide release', f => date(f.wideRelease), f => dt(f.wideRelease)]];
 const sections = [
   ['Streaming', 'streaming', [
@@ -129,8 +134,9 @@ document.getElementById('app').addEventListener('change', e => {
 document.getElementById('app').addEventListener('click', e => {
   const th = e.target.closest('th.sortable');
   if (!th) return;
-  const id = th.dataset.sec, col = +th.dataset.col, s = sorts[id];
-  sorts[id] = s && s.col === col ? { col, dir: -s.dir } : { col, dir: 1 };
+  const id = th.dataset.sec, col = +th.dataset.col, s = sorts[id] || DEFAULT_SORT;
+  sorts[id] = s.col === col ? { col, dir: -s.dir } : { col, dir: 1 };
+  saveSorts();
   render();
 });
 render();
