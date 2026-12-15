@@ -39,29 +39,10 @@ const D = window.OSCAR_DATA;
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const dash = '<span class="empty">—</span>';
 const date = d => d ? new Date(d + 'T12:00:00').toLocaleDateString('en-US', {year:'numeric', month:'short', day:'numeric'}) : dash;
-const PROVIDERS = [
-  [/prime video|amazon/i, 'https://www.amazon.com/s?i=instant-video&k='],
-  [/apple tv/i, 'https://tv.apple.com/us/search?term='],
-  [/fandango/i, 'https://athome.fandango.com/content/browse/search?searchString='],
-  [/netflix/i, 'https://www.netflix.com/search?q='],
-  [/disney\+/i, 'https://www.disneyplus.com/search?q='],
-  [/hulu/i, 'https://www.hulu.com/search?q='],
-  [/hbo/i, 'https://www.hbomax.com/search?q='],
-  [/youtube/i, 'https://www.youtube.com/results?search_query='],
-  [/vimeo/i, 'https://vimeo.com/search?q='],
-  [/mubi/i, 'https://mubi.com/en/search/films?query='],
-  [/kanopy/i, 'https://www.kanopy.com/en/search?query='],
-  [/hoopla/i, 'https://www.hoopladigital.com/search?q=']
-];
-// Known services deep-link to their own search; everything else falls back to JustWatch US.
-const link = (label, f) => {
-  const q = encodeURIComponent(f.title);
-  const p = PROVIDERS.find(([re]) => re.test(label));
-  const href = p ? p[1] + q : `https://www.justwatch.com/us/search?q=${q}`;
-  return `<a href="${href}" target="_blank" rel="noopener">${esc(label)}</a>`;
-};
-const links = (where, f) => where.split('/').map(w => link(w.trim(), f)).join(' / ');
-const money = (o, f) => !o ? dash : `$${o.price.toFixed(2)}` + ` · ${links(o.where || 'JustWatch', f)}`;
+// Exact JustWatch title page when known, otherwise a JustWatch US search.
+const jw = f => f.justwatch || `https://www.justwatch.com/us/search?q=${encodeURIComponent(f.title)}`;
+const link = (label, f) => `<a href="${jw(f)}" target="_blank" rel="noopener">${esc(label)}</a>`;
+const money = (o, f) => !o ? dash : `$${o.price.toFixed(2)}` + ` · ${link(o.where || 'JustWatch', f)}`;
 const tags = f => (f.subscription||[]).map(s => `<span class="tag">${link(s, f)}</span>`).join('');
 const name = f => `<strong>${esc(f.title)}</strong>` +
   ((f.categories || []).length ? `<div class="cats">${f.categories.map(c => `<span class="cat">${esc(c)}</span>`).join('')}</div>` : '');
