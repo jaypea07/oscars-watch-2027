@@ -13,7 +13,6 @@
   table { width:100%; border-collapse:collapse; font-size:.92rem }
   th, td { text-align:left; padding:.45rem .5rem; border-bottom:1px solid #333; vertical-align:top }
   th { color:#aaa; font-weight:600 }
-  .cat { color:#999; font-size:.8rem }
   .empty { color:#777; font-style:italic }
   .tag { display:inline-block; background:#2a2a2a; border-radius:4px; padding:0 .4rem; margin:0 .2rem .2rem 0 }
   th.sortable { cursor:pointer; user-select:none }
@@ -33,7 +32,7 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':
 const dash = '<span class="empty">—</span>';
 const date = d => d ? new Date(d + 'T12:00:00').toLocaleDateString('en-US', {year:'numeric', month:'short', day:'numeric'}) : dash;
 const money = o => !o ? dash : `$${o.price.toFixed(2)}` + (o.where ? ` · ${esc(o.where)}` : '');
-const name = f => `<strong>${esc(f.title)}</strong><br><span class="cat">${esc(f.category)}</span>`;
+const name = f => `<strong>${esc(f.title)}</strong>`;
 
 const KEY = 'oscars-watched-' + D.year;
 let watched = new Set();
