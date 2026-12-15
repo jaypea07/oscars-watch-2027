@@ -622,7 +622,8 @@ window.OSCAR_DATA = {
     "Casting",
     "Original Score",
     "Original Song"
-   ]
+   ],
+   "runtime": 105
   },
   {
    "title": "Artificial",
@@ -991,7 +992,8 @@ window.OSCAR_DATA = {
    },
    "categories": [
     "Documentary Feature"
-   ]
+   ],
+   "runtime": 232
   },
   {
    "title": "NAZA",
